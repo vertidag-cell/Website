@@ -1,0 +1,753 @@
+﻿ARKORIS    /    FULL SETUP FOR ARK SERVER OWNERS
+English transcript   ·   December 2026   ·   34:56
+
+Northstar ARK is fictional. Discord views are recreated for the tutorial. The dashboard runs with demo data. Never share credentials.
+
+00:00   Your first ARK cluster
+────────────────────────────────────────────────────
+
+00:00   Arkoris setup guide
+Let's set up Arkoris for an ARK server, from the first invite to a working cluster.
+
+00:06   Meet Northstar ARK
+Our example is Northstar ARK. It runs The Island and Ragnarok. The server, players and counts you'll see are examples.
+
+00:15   What players will see
+A new member should get a welcome, pick their own alerts, and find out which map has room.
+
+00:21   What staff should see
+A player report should reach Support without appearing in general chat. We'll test both sides before we finish.
+
+00:28   Choose the features you need
+Start with the free Discord tools. Later chapters cover Premium, Nitrado, tickets and payments. Use the chapter markers to skip anything you don't run.
+
+
+00:40   01   Invite Arkoris
+────────────────────────────────────────────────────
+
+00:40   Start with the server owner
+Sign in to Discord as the server owner. Keep the desktop app and your browser open side by side.
+
+00:48   Plan the player channels
+In your server, use the plus beside a category to create a text channel. We'll use welcome, get roles, and server status.
+
+00:56   Keep the test channel private
+Create a private staff channel called bot setup. Let only trusted staff in. We'll give Arkoris access after the invite.
+
+01:05   Open arkoris.net
+In your browser, go to Arkoris.net. Click Invite Arkoris. Invite Bot in the header is another way in.
+
+01:13   Choose the right Discord server
+On Discord's authorization screen, check the signed-in account. Choose the option to add the app to a server if Discord asks.
+
+01:22   Verify the server name
+Select Northstar ARK in this example. If your server is missing, check that the account owns it or has Manage Server. Then continue.
+
+01:31   Review the requested permissions
+Read through the permissions and confirm the server again. When you're comfortable with the request, choose Authorize and complete any verification.
+
+01:41   Open Server Settings, then Roles
+Back in Discord, open the server menu and choose Server Settings, then Roles. Find the new Arkoris role.
+
+01:48   Move Arkoris above the roles it grants
+Drag Arkoris above the roles it will assign. Here it needs to sit above Survivor and Events. Save your changes.
+
+01:57   Check role order
+A bot can only manage roles below its own. Leave sensitive roles out of any automatic or self-service selection.
+
+02:05   Check the channel overrides
+Edit the bot setup channel. Under Permissions, add Arkoris and check View Channel, Send Messages, and Embed Links. Save any changes.
+
+02:15   Check the bot’s server permissions
+Back in server roles, check Manage Roles for role assignment and Manage Channels for channel creation. Review those permissions before turning on automation.
+
+02:26   Try /help in the server
+Go to bot setup and type /help. Select the Arkoris command from Discord's suggestions and press Enter. Look for its reply.
+
+02:35   If no command appears
+If nothing appears, check the app is in this server, and that your role can use application commands here. Give commands a moment to sync.
+
+
+02:45   02   Staff access
+────────────────────────────────────────────────────
+
+02:45   Separate the two sets of permissions
+Discord controls who can open setup. Arkoris also has its own roles for tasks inside the bot.
+
+02:53   Run /setup as the owner
+In bot setup, type /setup. Use the server owner account, or an account with Manage Server or Administrator.
+
+03:02   Learn the five sections
+You'll see five categories and a separate Review Configuration button. If the private panel disappears while you follow along, run /setup again.
+
+03:12   Open Tickets & Staff
+Start with Tickets and Staff. This is where we'll decide who's allowed to change things.
+
+03:18   Choose Staff Roles & Permissions
+Select Staff Roles and Permissions. The selectors here refer to roles that already exist in your Discord.
+
+03:25   Create only the roles you need
+If the right role doesn't exist, create it under Server Settings, Roles. Give it a clear name, like Cluster Admin, and assign it to trusted people.
+
+03:35   Leave delegated owner access empty by default
+Back in the panel, leave Owner roles empty unless you really need another owner. These roles can reveal the Nitrado token and reset data.
+
+03:46   Reserve Head Admin for senior operators
+Head Admin adds sensitive controls, including ARK Guard settings and server configuration. Routine ticket helpers don't need that access.
+
+03:56   Assign the complete Admin role list
+In Admin roles, choose Cluster Admin. Include every role you want to keep at this level. A new selection replaces the previous list.
+
+04:06   Read back the saved role
+Check the role shown in the refreshed panel. An Arkoris admin role by itself doesn't give someone Discord's Manage Server permission.
+
+04:15   Delegate a leaderboard separately
+For someone who only runs the Cluster Alpha leaderboard, use its separate manager selector. We'll assign ticket helpers in the ticket settings.
+
+04:25   Keep staff roles out of public menus
+Make a rule for every panel you build. If a member can give themselves a role, that role must never grant staff access.
+
+
+04:33   03   Welcome and auto-roles
+────────────────────────────────────────────────────
+
+04:33   Build a first-join experience
+Let's give every new player a simple starting point, with one message and one basic role.
+
+04:41   Open Dashboard on arkoris.net
+Click Dashboard on Arkoris.net. Log in with Discord, review the access request, and authorize the connection on Discord's own page.
+
+04:51   Select the installed server
+Choose your server under Your servers. Check the name and Installed indicator. If you have a separate test server, take care here.
+
+05:00   Find the Setup Hub
+The Overview shows the selected server and the bot's status. Open Setup Hub in the left sidebar.
+
+05:07   Use the checklist as a reminder
+The hub lists modules and links to configuration. Marking a task done updates the checklist. You still need to save and test the actual setting.
+
+05:17   Open Welcome
+For this example, choose Welcome in the sidebar under Discord Server. You can also reach the welcome settings through /setup.
+
+05:26   Choose #welcome and turn it on
+Choose the welcome channel in the dropdown and turn on Welcome enabled. Make sure a new member can see that channel.
+
+05:33   Edit the greeting in the preview
+Click the message text. Try this greeting. Welcome to the server, then point the player to the rules and the get roles channel.
+
+05:42   Use the built-in placeholders
+Put server and user inside curly braces, exactly as shown. Arkoris fills them in when someone joins.
+
+05:50   Check the mention and save
+Choose whether to mention the new member. Check the preview and click Save changes. Reopen Welcome to verify it stuck.
+
+05:58   Open Auto Roles
+Next, open Auto Roles. Create a basic Survivor role in Discord first, if you haven't already.
+
+06:06   Pick Survivor only
+Use Add a role to choose Survivor. Check what it can see before granting it to everyone. Remove any unwanted roles from this list.
+
+06:15   Enable auto-roles and save
+Turn on Auto roles enabled. Leave Skip bot accounts on if this is just for players. Save changes.
+
+06:23   Find the Discord preview
+To test the greeting, return to Discord. Run /setup, choose Discord Server, then Welcome and Auto-Roles.
+
+06:31   Send Preview posts to the channel
+Check the channel name first. Send Preview actually posts there. Avoid the Sync members button unless you intend to grant roles to existing members too.
+
+06:42   Test a real join
+Ask a trusted tester to join. Confirm the greeting and check their role separately. A preview alone doesn't test role assignment.
+
+06:51   If a role is missing
+If the role is missing, check Manage Roles, the role order, and whether Survivor is a normal Discord role. Integration-managed roles can't be assigned this way.
+
+
+07:03   04   Role menus and XP
+────────────────────────────────────────────────────
+
+07:03   Build a menu for event pings
+We'll give players a way to opt into event alerts without giving them any moderation tools.
+
+07:10   Create an Events role
+In Discord, create an ordinary Events role below Arkoris. Leave management permissions off. This is the role people will toggle.
+
+07:19   Open Role Menus
+Back on the dashboard for the same server, select Role Menus.
+
+07:24   Create a new menu
+Click New Menu. The name describes the whole panel. Each choice gets its own label later.
+
+07:30   Name the panel Ping Roles
+Name it Ping Roles. Add a description, like Pick the pings you want to get.
+
+07:36   Choose Dropdown and #get-roles
+Choose the dropdown type, select the get roles channel, and click Create. Open the menu editor if it doesn't open automatically.
+
+07:45   Match the label to the Discord role
+Scroll to Role options. Select the Events role. Type Events in the label field and add a short explanation, like Get pinged for events.
+
+07:55   Add the option
+Click Add option. Repeat for any other safe notification roles. The preview should show a separate choice for each one.
+
+08:03   Save changes to the menu
+If you've changed the name, description, or destination, click Save settings. Double-check that the destination is get roles.
+
+08:12   Post the panel to Discord
+Return to the top, check the preview and post the menu. If it's already published, you'll see Re-post. Check for an existing panel first.
+
+08:22   Test both directions
+As a regular member, select Events. Check the role appeared on your profile, then use the same choice again and make sure it's removed.
+
+08:31   Optional XP for chat
+For chat levels, open XP and Leaderboards. Turn on XP if you want to reward activity.
+
+08:38   Set the XP range and cooldown
+Here's a starting example. Five to fifteen points per message, with a sixty second cooldown. Adjust those numbers to match your community.
+
+08:48   Exclude command channels
+Choose a level-up channel, and add bot command channels to Ignored channels. That keeps command spam out of the competition.
+
+08:57   Save and verify with /rank
+Save changes. Have a tester send a normal message in a counted channel, then run /rank to check their progress.
+
+
+09:05   05   Free population checks
+────────────────────────────────────────────────────
+
+09:05   Look up a public cluster
+Now for the first ARK test. Anyone can look up public population data without giving Arkoris a Nitrado token.
+
+09:15   Run /pop view
+In a channel where players can use commands, type /pop view. Choose the game first. Our example runs Survival Ascended.
+
+09:24   Choose the player platform
+Choose a platform, even for Ascended. Ascended uses crossplay results. For Survival Evolved, the platform actually narrows your search.
+
+09:34   Enter a distinctive part of the name
+Enter Northstar in the optional cluster field, then send the command. Use a distinctive part of your own server name.
+
+09:42   Check the result before sharing it
+Leaving the field empty can return a different cluster. If several results match, choose the correct one and compare the map names.
+
+09:51   Open Map Breakdown
+Click Map Breakdown. On our example cluster, Ragnarok has thirty-eight players, and The Island has twenty-two. That's sixty across both maps.
+
+10:02   Check how fresh the data is
+Check the update time and capacity as well as the count. If a reading looks old, refresh before you report a map as empty.
+
+10:10   Try /pop chart
+For a trend, use /pop chart. Choose game, platform, and cluster. Set a time frame, like the past twenty-four hours.
+
+10:19   A chart needs history
+A new or untracked cluster might have too little history to draw a chart. Try a wider time frame or check again after more readings.
+
+10:29   Free setup checkpoint
+If all you need is Discord onboarding and public counts, jump to the final checks. We'll connect private server data in the next chapters.
+
+
+10:39   06   Premium and ARK Guard
+────────────────────────────────────────────────────
+
+10:39   Prepare the admin controls first
+Before we link any maps, let's check the subscription and make sure legitimate admins won't be flagged by surprise.
+
+10:47   Run /subscribe in the intended server
+Run /subscribe as the owner in the Discord server you intend to upgrade. Each server has its own subscription.
+
+10:56   Check the current status
+Choose View status first. If you already have active Premium, you can skip checkout.
+
+11:01   Review the plan before paying
+If you're upgrading, compare Monthly and Annual. Check the price, duration, and server before you choose a plan.
+
+11:09   Confirm activation once
+Complete checkout through PayPal only if you intend to buy. Return to the panel and refresh the payment status. Don't pay twice if confirmation takes a moment.
+
+11:20   Open /ark in a staff channel
+Now run /ark. This opens a private command center for ARK admins. We'll set up protection before staff use any in-game admin commands.
+
+11:31   Choose ARK Guard
+Open ARK Guard. Start with the people who are actually authorized to run admin commands on these maps.
+
+11:38   Open Trusted Admins
+Choose Trusted Admins and read the current auto-ban setting. This one deserves a pause.
+
+11:45   Check enforcement before linking maps
+Unauthorized admin auto-ban can be on by default. An unlisted admin using an in-game command could be banned across your linked maps.
+
+11:55   If it says ON, switch it off for this example
+For our review-first setup, if the button says On, click once to turn it off. If it's already off, leave it alone.
+
+12:02   Verify OFF, then choose Add Admin
+Confirm the panel now says Off. Check the names already listed. Choose Add Admin for each missing operator.
+
+12:10   Enter the exact in-game gamertag
+Enter their verified gamertag exactly as it appears in game. A nickname in Discord can be completely different.
+
+12:19   Route alerts to the right people
+Read the list back. Pick the role that should receive alerts, or leave it clear for the server owner. Keep this list current as staff change.
+
+12:28   Return to ARK Guard and open Cheater Detection
+Back on ARK Guard, open Cheater Detection. There is a separate setting here for low gamerscore bans.
+
+12:35   Check the separate low-gamerscore setting
+Check its current state. We're leaving automatic enforcement off for this walkthrough.
+
+12:41   Treat flags as leads
+When a player is flagged, compare the supporting details with game logs, timing, and identity before acting. A signal alone doesn't establish cheating.
+
+
+12:52   07   Connect Nitrado
+────────────────────────────────────────────────────
+
+12:52   Link the hosting account privately
+Now we'll connect the account that owns our maps. Pause any screen share or recording before you open a real token.
+
+13:01   Find the account that owns the maps
+Sign in at server dot Nitrado dot net. Under My Services, confirm that you can see both game servers. Note which names belong to this cluster.
+
+13:12   Find Long Life Tokens
+Open the account menu, find the Developer Portal, and look for Long Life Tokens. The exact location can vary with the account layout.
+
+13:21   Create a dedicated token
+Give the token a recognizable description, like Northstar Arkoris. Choose the service access needed to read your game servers. Leave unrelated permissions off.
+
+13:33   Keep the token private
+Generate the token and copy it privately. Treat it like a password. Never paste it into chat, a support ticket, or a screenshot.
+
+13:43   Return to /setup
+Go back to Discord as the server owner. Run /setup and choose ARK Integration.
+
+13:49   Choose Nitrado & Maps
+Select Nitrado and Maps. You'll see two account slots. We're only using the first.
+
+13:55   Press Enter Token 1
+Choose Enter Token One. If you see Premium required, check the subscription for this exact Discord server before going any further.
+
+14:05   Use the private token form
+Paste the token only into the Nitrado API Token field in the private form. Our example hides the value. Your screen may show it.
+
+14:14   Submit once and wait for validation
+Submit once. Arkoris checks the token before saving it. Wait for the setup panel to come back.
+
+14:21   Check Account 1
+Look for a connected first account and a masked token. Avoid View Token during a screen share. It can reveal the full value.
+
+14:30   Refresh the list of services
+Click Refresh Services if a map is missing or you just rented it. A second account uses Add Token Two, only if you actually have one.
+
+14:40   Open Select Maps
+Choose Select Maps. Having an account connected is only the first step. You still need to choose which services this Discord should manage.
+
+14:50   Select the live maps only
+Match both the map and service name. Select The Island and Ragnarok. We're leaving out a staging server on the same account.
+
+14:59   Review the full list and save
+Check every selection, including any older maps you want to keep. Press Save Selection once, and let the bot finish.
+
+15:07   Verify Linked Maps Saved
+Look for Linked Maps Saved. Confirm there are exactly two entries and compare their service numbers against the host. Player tracking fills in as people come online.
+
+15:18   Reopen View Linked Maps
+Return to the setup panel and choose View Linked Maps to audit the saved list. Removing a token also disconnects that account's maps.
+
+15:28   If validation or discovery fails
+If validation fails, check whether the token was revoked or copied incompletely. If validation succeeds but the list is wrong, check account ownership and service access.
+
+15:40   If a credential is exposed
+If you accidentally share a token, revoke it at Nitrado, create a replacement, and update that account in Arkoris. Recheck the linked maps afterwards.
+
+
+15:52   08   Live boards and lookup
+────────────────────────────────────────────────────
+
+15:52   Compare the private and public views
+Let's check the linked servers privately, then publish a status board where players can find it.
+
+15:58   Choose /ark, then Population
+Run /ark and choose Population. This view checks your linked maps. It can differ from a public search with a similar name.
+
+16:07   Confirm the two-map total
+Compare each row with Nitrado. Look for the two expected servers, the online count, and any offline status. Use Refresh if needed.
+
+16:17   Open Player Lookup
+To test tracking, ask a volunteer to join a linked map. From the command center, open Player Lookup.
+
+16:24   Check Online Players
+Choose Online Players, or use By Map to narrow the list. Allow time for the connection to register.
+
+16:32   Look up a known player
+Use Search Player with the volunteer's name. Search Tribe is separate. If the result is empty, confirm the player joined a linked map after setup.
+
+16:42   Switch to #server-status first
+Here's the important part. Switch to the actual server status channel before opening the panel again. The board posts in the channel you're in.
+
+16:52   Check who can read and post
+Make sure players can read this channel and Arkoris can send messages and embed links. You can keep regular members from posting here.
+
+17:01   Run /ark here and open Live Boards
+In this channel run /ark, then choose Live Boards. Only the management panel is private.
+
+17:08   Click Post status board
+Click Post status board once. The board itself is visible to anyone who can read this channel.
+
+17:15   Verify the posted message
+Check the server names, slot counts, and number online. After a player joins or leaves, wait for the refresh interval and watch the same message update.
+
+17:26   Allow time for a refresh
+The panel shows the refresh interval. You can also publish an online player list or a leaderboard. Decide who should see player names first.
+
+17:36   Move a board without leaving stale info
+To move the board, stop status updates here. The old message stays behind. Remove or label that stale message, then post a new board in the right channel.
+
+
+17:47   09   Logs and game chat
+────────────────────────────────────────────────────
+
+17:47   Prove the source works first
+Before we create log channels, let's check that the maps are actually producing data Arkoris can read.
+
+17:55   Open Review Configuration
+Run /setup and choose Review Configuration. Look for a Game logs line for each of the two linked maps.
+
+18:03   Read the result for each map
+Here the Island log is readable. Ragnarok shows a warning. A working token doesn't tell you whether the game is writing chat or kill events.
+
+18:13   If a log has no events
+If a log opens but there are no events, check the game log setting for that map in Nitrado. Plan any required restart with your players.
+
+18:23   If access fails
+If Arkoris can't read the server at all, check which account owns that service. If it's still waiting for a first check, give it time.
+
+18:33   Inspect /ark, then Live Logs
+Open /ark and choose Live Logs. Have your tester send a harmless line of in-game chat on the map you're checking.
+
+18:41   Filter by map and event type
+Filter by that map. Select Chat, then Refresh. Compare the message and time. The other filters cover joins, kills, tribe activity and admin commands.
+
+18:52   Open Logs & Monitoring
+Now go back to /setup and choose Logs and Monitoring. Decide which staff should have access before creating anything.
+
+19:00   Generate Logs can create channels immediately
+Treat Generate Logs as a live action. It can create categories and channels straight away. Check existing log channels and their privacy settings first.
+
+19:11   Confirm permissions first
+Check Manage Channels, the ability to create and post in forums, and the staff roles from earlier. If you already have working destinations, review them first.
+
+19:22   Generate only when ready
+On this example server we're ready, so we choose Generate Logs once. Read the result for created or reused channels and any warnings.
+
+19:32   Inspect the new categories
+Find the log categories at the bottom of the server. Check a regular player's view. Staff activity, ticket records and admin logs should be private.
+
+19:42   Open Forum Log Categories
+Return to Logs and Monitoring and open Forum Log Categories. Check which destinations exist before generating any additional forums.
+
+19:52   Keep all the feeds you want
+Use the forum selector to keep the categories you want, like Chat, Kills, and Admin. Check the refreshed list and the posts for each map.
+
+20:02   Optional relay to a text channel
+If you want in-game chat copied to Discord, go to /setup, ARK Integration, Live Game Chat. Tell players where their messages will appear.
+
+20:12   Choose a restricted test channel
+Pick a text channel. We're starting with a private game chat test channel so we can verify the relay before widening access.
+
+20:21   Send a new in-game message
+Send a new line in game after choosing the channel. Look for that line and its map name in Discord. Old chat won't be replayed.
+
+20:30   Clear the selection to disable it
+If the relay is quiet, check Live Logs first, then the destination permissions. To turn the relay off, clear the channel selection.
+
+
+20:39   10   Support tickets
+────────────────────────────────────────────────────
+
+20:39   Build one complete support flow
+Let's build a player report. A member will choose a topic, answer two questions, and reach a private space with Support.
+
+20:48   Prepare the panel, category and log
+Prepare a public text channel called open a ticket, a category called Tickets, and a private text channel called ticket logs. Create a Support role.
+
+20:59   Open the ticket system
+From /setup choose Tickets and Staff, then Ticket System. Check for an existing panel before you build one.
+
+21:07   Choose Create Panel
+We'll use Create Panel to control every setting. Leave the option to see all tickets alone unless someone really needs access across every panel.
+
+21:17   Give the panel a unique internal name
+For the internal name, type support followed by the number one, all lowercase. Use Player Support as the public title.
+
+21:26   Add a clear prompt
+Set the type to support. For the dropdown, enter What do you need help with? Add a short description and submit.
+
+21:33   Set the public panel channel
+On the panel screen, use Pick the panel channel. Choose open a ticket. This is where the menu will live, separate from the private conversations.
+
+21:43   Open Options
+Choose Options. Each option represents a reason for opening a ticket, and can have its own staff and questions.
+
+21:51   Add a Player Report option
+Click Add Option. For our first option, we'll use Player Report.
+
+21:56   Describe the report and review the timer
+Give it a description. Check the auto-close hours against your staff's response time. We'll enter twenty-four hours here, then submit.
+
+22:05   Choose the Tickets category
+In the new option, choose the Tickets category as the parent. Confirm the bot can create and manage channels there.
+
+22:13   Give Support access to this option
+Under Staff roles, select Support. A team handling reports doesn't automatically need to see purchases or other private cases.
+
+22:22   Route records to #ticket-logs
+Choose the private ticket logs text channel. Make sure Arkoris can send messages and attach files there.
+
+22:30   Check Enabled and Transcripts
+Read each switch. We want Enabled and Transcripts on for this example. Keep Payment off for reports. Only keep records your community needs.
+
+22:40   Open Questions
+Choose Questions. We'll ask for just enough information to investigate. Never ask a player for a password, token, or payment card details.
+
+22:51   Choose Add Question
+Click Add Question and start with a short answer for the map.
+
+22:55   Ask which map
+Use Which map as the label, and The Island as the example. Set type to short, required to yes, leave choices blank, and submit.
+
+23:04   Ask what happened and when
+Click Add Question again. Ask what happened and when, including a time zone. Use paragraph for a longer answer and set required to yes.
+
+23:14   Review both questions
+Check that both questions appear. Use Back to return through the option and its list to the panel. Check the option is enabled.
+
+23:23   Publish with Repost / Refresh
+On Player Support, check the channel and enabled status once more. Choose Repost or Refresh, then open the public channel to verify the post.
+
+23:33   Test as a player
+Have the tester choose Player Report and submit a harmless sample. Use a fictional name and include the map, time, and time zone.
+
+23:42   Verify privacy with three views
+The reporter and Support should see the case. An unrelated regular member should see only the public menu. Check any broad staff overrides if this fails.
+
+23:53   Close the test case
+Reply as Support, then choose Close. Give a reason if prompted and confirm. Do this only in the test ticket.
+
+24:01   Check the saved transcript
+Look in the private log for the closed case and its transcript. If it's missing, check the option's transcript switch, log destination, and file permissions.
+
+
+24:12   11   Community and staff tools
+────────────────────────────────────────────────────
+
+24:12   Add the tools your team will use
+We've covered the core setup. Here are three extra workflows for communities with active players and a staff team.
+
+24:20   Open Suggestions & Polls
+For player feedback, open /setup, Discord Server, Suggestions and Polls. We'll give suggestions a dedicated home.
+
+24:30   Choose #suggestions
+Select a readable text channel called suggestions. Arkoris can post instructions there, so check that the channel is ready.
+
+24:38   Test /suggest
+Run /suggest and send a harmless idea. Check that the post lands in suggestions and is visible to the people you want to hear from.
+
+24:48   Start a Premium Cluster Alpha board
+For a competitive season, open /setup in the channel where the leaderboard should go. Choose ARK Integration, then Cluster Alpha.
+
+24:58   Open Settings before posting
+In Settings, check the board title, update interval, and how many tribes appear. Save the settings before adding your first tribe.
+
+25:07   Pick a clear season name
+We're calling this Northstar Season One, with a five minute update interval. Use a name players can distinguish from last season's standings.
+
+25:16   Choose Create Tribe
+Use Create Tribe for an approved entry. Gather a team name, map, and an area the team is happy to share.
+
+25:24   Enter the public details
+Fill in the name, map, and area. Avoid private base coordinates. Use zero starting points unless your published rules say otherwise.
+
+25:34   Post in the intended channel
+Check the current channel. Choose Post Leaderboard, then verify the public entry. For scoring, use Add Points, pick a tribe, and record a reason.
+
+25:44   Optional staff earnings
+If your team tracks compensation, open /setup, Tickets and Staff, then Staff Pay. Agree on the rates and currency with your team first.
+
+25:55   Keep earnings private
+Choose a restricted earnings forum or text channel. Select your team's currency. Confirm regular members can't see these records.
+
+26:04   Create a tier from a staff role
+Use Add or edit tiers and pick one staff role. Start with Support. That opens the tier for the selected role.
+
+26:12   Open Edit fields
+Choose Edit fields. Check the priority, basic, medium, and advanced ticket rates, plus any auction percentage. Use your own agreed values.
+
+26:23   Review the saved tier
+Submit and review the tier. Event rates have separate settings. Check the first legitimate work log against the agreed rate before relying on the totals.
+
+
+26:34   12   Payment providers
+────────────────────────────────────────────────────
+
+26:34   Keep billing and sales separate
+Paying for Arkoris and collecting money from players are separate processes. Skip this chapter if you don't sell anything.
+
+26:43   Start in an isolated test server
+Use a separate test environment. Don't replace working live credentials to follow along. Stop sharing your screen, and choose one provider to begin.
+
+26:53   PayPal setup on the dashboard
+For PayPal, open the correct server on the web dashboard. In the sidebar choose Payments, then scroll to PayPal API and Webhooks.
+
+27:03   Copy this server’s Webhook URL
+Copy the Webhook URL shown on your own page. A webhook is how the payment provider tells Arkoris what happened to a checkout.
+
+27:12   Use a PayPal sandbox app
+Open PayPal Developer. Under Apps and Credentials, switch to Sandbox. Create or choose the app for this test.
+
+27:21   Subscribe to the completed capture event
+Add a webhook to that app. Paste your Arkoris address, choose the payment capture completed event shown here, and save. Copy the new webhook ID.
+
+27:31   Match the mode and the app
+Back in Arkoris, choose Sandbox and the Orders API flow. Check the brand name that buyers will see.
+
+27:39   Enter the three matching values privately
+Use the client ID and secret from the same sandbox app, plus the webhook ID you just copied. Keep these out of chat and screenshots.
+
+27:49   Save credentials and test the connection
+Click Save credentials, then Test connection. Check the account and mode. A connection test alone doesn't prove that a paid order will update.
+
+27:59   Open Payment Providers in Discord
+For a full PayPal test, run /setup, choose Payments and Branding, then Payment Providers. Verify it still says sandbox.
+
+28:08   Use a sandbox buyer
+Use the sandbox test order only in that mode. Complete checkout with a separate sandbox buyer. Look for an automatic paid update in Discord.
+
+28:18   Stripe is a separate option
+If you prefer Stripe, start in a Stripe sandbox. On the same Discord panel, copy your Stripe webhook address. The PayPal address is different.
+
+28:28   Choose the Checkout Session event
+In Stripe Workbench, open Webhooks and create an event destination for your account. Choose the checkout session completed event shown here.
+
+28:38   Match the endpoint to the sandbox
+Select a webhook endpoint, paste the Stripe address from Arkoris and save. Find the signing secret for that exact endpoint.
+
+28:47   Use Set Stripe Keys privately
+Return to Payment Providers. Select Set Stripe Keys. Make sure you're using the private form opened by the bot.
+
+28:55   Use test credentials together
+Enter your sandbox secret key and its matching webhook signing secret. Submit, then use Test Stripe and check the account and mode.
+
+29:04   Verify the active provider
+If both providers are configured, check which one handles new payment links. Review the currency and keep your payment log restricted to authorized staff.
+
+29:15   Verify payment and delivery independently
+Run a test checkout. Match the provider's completed event to the correct order. Confirm that Discord updates automatically before you consider the test complete.
+
+29:26   If a payment stays pending
+If the order stays pending, check event delivery, the exact endpoint, and the mode. Verify the provider's record before delivering anything or requesting another payment.
+
+29:38   Before accepting real payments
+For a real launch, configure the separate live credentials and live webhook together. Verify the receiving account. Never mix test keys with a live endpoint.
+
+
+29:49   13   Store and branding
+────────────────────────────────────────────────────
+
+29:49   Keep the store closed while building
+Let's build one example product without charging real money. We'll use server credits, then finish the look of the server.
+
+29:58   Open Store Manager
+From your server dashboard choose Store Manager. This opens a separate workspace for products, orders, and store settings.
+
+30:07   Open the store’s Settings
+Check the server name and open Settings. We'll leave Store open switched off while we set up.
+
+30:13   Choose the checkout methods
+For this example, switch Accept money off and Accept credits on. Only use credits if your community already has a way for players to earn them.
+
+30:23   Set the title and description
+Give the store a recognizable title, set its currency, and describe what you offer. Check the custom link for spelling.
+
+30:31   Check Test mode carefully
+Store Test mode allows free checkout. Keep it off on a public shop. If you use it, use a separate test environment with harmless test products.
+
+30:42   Save settings
+Save settings. Reopen them to confirm the shop is still closed and the intended payment options were saved.
+
+30:49   Choose Products, then Add product
+Choose Products, then Add product. If you want categories, create those under Categories first. We'll use Kits.
+
+30:58   Describe the item and how to get it
+Name the product Starter Kit. List exactly what a player receives, where to redeem it, and how long staff delivery usually takes.
+
+31:07   Use one price for the example
+We'll put five hundred in Price, credits, and leave the money field blank. Check the two boxes carefully. They use different units.
+
+31:16   Select Code in ticket for manual items
+Under How it's delivered, select Code in ticket for a staff handoff. A Discord role is the other option for a role-based purchase.
+
+31:25   Review stock, limits, and visibility
+Set stock and a per-user limit if needed. Review Visible in store before saving. Keep the storefront closed until the test is complete.
+
+31:35   Save the product
+Click Add product. Reopen it from Products and confirm the price, delivery type, and stock. Make sure Support knows how to handle a redemption.
+
+31:45   Check a sample order
+Here's a separate example of a store with orders. Open Orders and filter for Needs delivery. Match the order and redemption to the right customer.
+
+31:56   Verify the handoff
+A payment and a handoff are two different steps. Verify the items were handed over before marking delivery complete. Check that the order status changes.
+
+32:06   Review the storefront before sharing
+When you're ready, double-check Test mode is off. Turn Store open on, save, and inspect the public link as a player before sharing it.
+
+32:16   Open Branding on the main dashboard
+Back on the main server dashboard, open Branding. This changes how Arkoris messages look in your community.
+
+32:24   Choose a readable accent and footer
+Choose a primary color with good contrast. Add a short footer so players can tell which cluster sent the message.
+
+32:31   Save and verify a fresh message
+Check the live preview, save changes, then open a fresh bot response in Discord. Check that your footer and accent are readable on mobile.
+
+
+32:42   14   Final checks
+────────────────────────────────────────────────────
+
+32:42   Run a launch check
+Let's do one last pass. You'll know what works, what's optional, and what to include if you need support.
+
+32:49   Run /setup, then Review Configuration
+Open /setup again and click Review Configuration. Read each line in the result. Check both the message and any suggested route under it.
+
+33:00   Read the symbols
+A red cross needs attention. A yellow warning needs review. Green is a successful check. Gray marks an optional item, like payments on a free community.
+
+33:11   Fix one item at a time
+In our example, one map isn't producing game events. We check the host's game log settings, then send another test message on that map.
+
+33:21   Choose Re-run Check
+After the next log read, press Re-run Check. If you need a new panel, open /setup again. Compare the same line before and after.
+
+33:30   Verify the result, then test in Discord
+Both maps now show readable logs in this example. The report checks configuration. A real user test tells you whether the experience works.
+
+33:41   Test as a regular player
+With a regular member, verify welcome, the Survivor role, the Events toggle, and /pop view. Check they can't see staff logs or another person's ticket.
+
+33:51   Test as Support
+With a helper, open and close a sample report. Confirm the transcript arrives privately and that the helper has no unnecessary administrative access.
+
+34:03   Test as owner
+As the owner, check the linked map list, the status board after a refresh, and the trusted admin list. Leave destructive controls alone during testing.
+
+34:13   Keep a simple handover
+Keep a private note of your channel names, who manages each panel, and when you tested it. Leave out credentials. Repeat this check after staff or map changes.
+
+34:24   Get help with a specific symptom
+If you're stuck, visit Arkoris.net/support. Include the command, what you expected, what happened, and the time with your time zone.
+
+34:34   Share a redacted screenshot only
+Crop out player details, private messages, and all credentials. Say whether the problem affects one map, one channel, or the whole server.
+
+34:45   Arkoris is ready for your community
+That's the full setup. Invite your first players, keep the guide handy, and come back to Review Configuration whenever the cluster changes.

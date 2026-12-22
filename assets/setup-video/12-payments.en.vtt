@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:05.568
+Paying for Arkoris and collecting money
+from players are separate processes.
+
+00:00:05.568 --> 00:00:08.525
+Skip this chapter if
+you don't sell anything.
+
+00:00:09.346 --> 00:00:11.502
+Use a separate test environment.
+
+00:00:11.502 --> 00:00:15.083
+Don't replace working
+live credentials to follow along.
+
+00:00:15.083 --> 00:00:18.965
+Stop sharing your screen,
+and choose one provider to begin.
+
+00:00:19.546 --> 00:00:23.316
+For PayPal, open the correct
+server on the web dashboard.
+
+00:00:23.316 --> 00:00:28.778
+In the sidebar choose Payments, then
+scroll to PayPal API and Webhooks.
+
+00:00:29.380 --> 00:00:33.198
+Copy the Webhook URL
+shown on your own page.
+
+00:00:33.198 --> 00:00:38.156
+A webhook is how the payment provider
+tells Arkoris what happened to a checkout.
+
+00:00:38.746 --> 00:00:43.937
+Open PayPal Developer. Under Apps
+and Credentials, switch to Sandbox.
+
+00:00:43.937 --> 00:00:46.546
+Create or choose the app for this test.
+
+00:00:47.146 --> 00:00:50.778
+Add a webhook to that app.
+Paste your Arkoris address,
+
+00:00:50.778 --> 00:00:54.820
+choose the payment capture completed
+event shown here, and save.
+
+00:00:54.820 --> 00:00:57.058
+Copy the new webhook ID.
+
+00:00:57.646 --> 00:01:02.019
+Back in Arkoris, choose Sandbox
+and the Orders API flow.
+
+00:01:02.019 --> 00:01:04.779
+Check the brand name that buyers will see.
+
+00:01:05.380 --> 00:01:09.235
+Use the client ID and secret
+from the same sandbox app,
+
+00:01:09.235 --> 00:01:11.891
+plus the webhook ID you just copied.
+
+00:01:11.891 --> 00:01:14.562
+Keep these out of chat and screenshots.
+
+00:01:15.146 --> 00:01:20.317
+Click Save credentials, then Test
+connection. Check the account and mode.
+
+00:01:20.317 --> 00:01:24.403
+A connection test alone doesn't
+prove that a paid order will update.
+
+00:01:25.013 --> 00:01:29.983
+For a full PayPal test, run /setup,
+choose Payments and Branding,
+
+00:01:29.983 --> 00:01:33.783
+then Payment Providers.
+Verify it still says sandbox.
+
+00:01:34.380 --> 00:01:37.580
+Use the sandbox test
+order only in that mode.
+
+00:01:37.580 --> 00:01:40.989
+Complete checkout with
+a separate sandbox buyer.
+
+00:01:40.989 --> 00:01:44.243
+Look for an automatic
+paid update in Discord.
+
+00:01:44.846 --> 00:01:48.223
+If you prefer Stripe,
+start in a Stripe sandbox.
+
+00:01:48.223 --> 00:01:52.148
+On the same Discord panel,
+copy your Stripe webhook address.
+
+00:01:52.148 --> 00:01:54.273
+The PayPal address is different.
+
+00:01:54.880 --> 00:01:56.405
+In Stripe Workbench,
+
+00:01:56.405 --> 00:02:00.476
+open Webhooks and create an event
+destination for your account.
+
+00:02:00.476 --> 00:02:04.005
+Choose the checkout session
+completed event shown here.
+
+00:02:04.613 --> 00:02:09.507
+Select a webhook endpoint, paste
+the Stripe address from Arkoris and save.
+
+00:02:09.507 --> 00:02:12.765
+Find the signing secret
+for that exact endpoint.
+
+00:02:13.346 --> 00:02:17.386
+Return to Payment Providers.
+Select Set Stripe Keys.
+
+00:02:17.386 --> 00:02:20.787
+Make sure you're using the private
+form opened by the bot.
+
+00:02:21.380 --> 00:02:25.755
+Enter your sandbox secret key
+and its matching webhook signing secret.
+
+00:02:25.755 --> 00:02:30.104
+Submit, then use Test Stripe
+and check the account and mode.
+
+00:02:30.713 --> 00:02:35.728
+If both providers are configured, check
+which one handles new payment links.
+
+00:02:35.728 --> 00:02:40.695
+Review the currency and keep your payment
+log restricted to authorized staff.
+
+00:02:41.280 --> 00:02:42.861
+Run a test checkout.
+
+00:02:42.861 --> 00:02:46.678
+Match the provider's completed
+event to the correct order.
+
+00:02:46.678 --> 00:02:51.618
+Confirm that Discord updates automatically
+before you consider the test complete.
+
+00:02:52.213 --> 00:02:55.458
+If the order stays pending,
+check event delivery,
+
+00:02:55.458 --> 00:02:59.862
+the exact endpoint, and the mode.
+Verify the provider's record
+
+00:02:59.862 --> 00:03:03.811
+before delivering anything or
+requesting another payment.
+
+00:03:04.413 --> 00:03:08.048
+For a real launch, configure
+the separate live credentials
+
+00:03:08.048 --> 00:03:11.891
+and live webhook together.
+Verify the receiving account.
+
+00:03:11.891 --> 00:03:14.911
+Never mix test keys with a live endpoint.

@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:05.700
+Let's set up Arkoris for an ARK server,
+from the first invite to a working cluster.
+
+00:00:06.513 --> 00:00:11.269
+Our example is Northstar ARK.
+It runs The Island and Ragnarok.
+
+00:00:11.269 --> 00:00:15.015
+The server, players and counts
+you'll see are examples.
+
+00:00:15.613 --> 00:00:17.513
+A new member should get a welcome,
+
+00:00:17.513 --> 00:00:20.949
+pick their own alerts,
+and find out which map has room.
+
+00:00:21.547 --> 00:00:25.650
+A player report should reach Support
+without appearing in general chat.
+
+00:00:25.650 --> 00:00:28.434
+We'll test both sides before we finish.
+
+00:00:29.047 --> 00:00:31.318
+Start with the free Discord tools.
+
+00:00:31.318 --> 00:00:35.833
+Later chapters cover Premium,
+Nitrado, tickets and payments.
+
+00:00:35.833 --> 00:00:39.178
+Use the chapter markers
+to skip anything you don't run.

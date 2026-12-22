@@ -1,0 +1,119 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:03.287
+We'll give players a way to opt into event
+
+00:00:03.287 --> 00:00:06.299
+alerts without giving
+them any moderation tools.
+
+00:00:07.113 --> 00:00:11.452
+In Discord, create an ordinary
+Events role below Arkoris.
+
+00:00:11.452 --> 00:00:16.160
+Leave management permissions off.
+This is the role people will toggle.
+
+00:00:16.747 --> 00:00:20.766
+Back on the dashboard for the same
+server, select Role Menus.
+
+00:00:21.347 --> 00:00:24.769
+Click New Menu. The name
+describes the whole panel.
+
+00:00:24.769 --> 00:00:27.203
+Each choice gets its own label later.
+
+00:00:27.813 --> 00:00:32.653
+Name it Ping Roles. Add a description,
+like Pick the pings you want to get.
+
+00:00:33.247 --> 00:00:38.088
+Choose the dropdown type, select
+the get roles channel, and click Create.
+
+00:00:38.088 --> 00:00:41.601
+Open the menu editor if it
+doesn't open automatically.
+
+00:00:42.213 --> 00:00:45.950
+Scroll to Role options.
+Select the Events role.
+
+00:00:45.950 --> 00:00:49.789
+Type Events in the label field
+and add a short explanation,
+
+00:00:49.789 --> 00:00:51.666
+like Get pinged for events.
+
+00:00:52.247 --> 00:00:56.894
+Click Add option. Repeat for any
+other safe notification roles.
+
+00:00:56.894 --> 00:00:59.997
+The preview should show
+a separate choice for each one.
+
+00:01:00.580 --> 00:01:05.683
+If you've changed the name, description,
+or destination, click Save settings.
+
+00:01:05.683 --> 00:01:08.860
+Double-check that
+the destination is get roles.
+
+00:01:09.447 --> 00:01:12.996
+Return to the top, check
+the preview and post the menu.
+
+00:01:12.996 --> 00:01:15.911
+If it's already published,
+you'll see Re-post.
+
+00:01:15.911 --> 00:01:18.438
+Check for an existing panel first.
+
+00:01:19.047 --> 00:01:21.698
+As a regular member, select Events.
+
+00:01:21.698 --> 00:01:24.173
+Check the role appeared on your profile,
+
+00:01:24.173 --> 00:01:27.817
+then use the same choice again
+and make sure it's removed.
+
+00:01:28.413 --> 00:01:31.862
+For chat levels, open XP and Leaderboards.
+
+00:01:31.862 --> 00:01:34.893
+Turn on XP if you want to reward activity.
+
+00:01:35.480 --> 00:01:37.350
+Here's a starting example.
+
+00:01:37.350 --> 00:01:42.018
+Five to fifteen points per message,
+with a sixty second cooldown.
+
+00:01:42.018 --> 00:01:44.907
+Adjust those numbers
+to match your community.
+
+00:01:45.513 --> 00:01:50.546
+Choose a level-up channel, and add bot
+command channels to Ignored channels.
+
+00:01:50.546 --> 00:01:53.521
+That keeps command spam
+out of the competition.
+
+00:01:54.113 --> 00:01:59.053
+Save changes. Have a tester send
+a normal message in a counted channel,
+
+00:01:59.053 --> 00:02:01.931
+then run /rank to check their progress.

@@ -1,0 +1,160 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:02.478
+Before we create log channels,
+
+00:00:02.478 --> 00:00:07.078
+let's check that the maps are actually
+producing data Arkoris can read.
+
+00:00:07.880 --> 00:00:11.594
+Run /setup and choose Review Configuration.
+
+00:00:11.594 --> 00:00:15.434
+Look for a Game logs line
+for each of the two linked maps.
+
+00:00:16.047 --> 00:00:20.427
+Here the Island log is readable.
+Ragnarok shows a warning.
+
+00:00:20.427 --> 00:00:25.504
+A working token doesn't tell you whether
+the game is writing chat or kill events.
+
+00:00:26.113 --> 00:00:28.771
+If a log opens but there are no events,
+
+00:00:28.771 --> 00:00:32.302
+check the game log setting
+for that map in Nitrado.
+
+00:00:32.302 --> 00:00:35.519
+Plan any required restart
+with your players.
+
+00:00:36.113 --> 00:00:41.290
+If Arkoris can't read the server at all,
+check which account owns that service.
+
+00:00:41.290 --> 00:00:44.721
+If it's still waiting
+for a first check, give it time.
+
+00:00:45.313 --> 00:00:48.169
+Open /ark and choose Live Logs.
+
+00:00:48.169 --> 00:00:52.785
+Have your tester send a harmless line
+of in-game chat on the map you're checking.
+
+00:00:53.380 --> 00:00:57.056
+Filter by that map.
+Select Chat, then Refresh.
+
+00:00:57.056 --> 00:00:59.098
+Compare the message and time.
+
+00:00:59.098 --> 00:01:04.019
+The other filters cover joins, kills,
+tribe activity and admin commands.
+
+00:01:04.613 --> 00:01:08.548
+Now go back to /setup
+and choose Logs and Monitoring.
+
+00:01:08.548 --> 00:01:12.312
+Decide which staff should have
+access before creating anything.
+
+00:01:12.913 --> 00:01:15.794
+Treat Generate Logs as a live action.
+
+00:01:15.794 --> 00:01:19.074
+It can create categories
+and channels straight away.
+
+00:01:19.074 --> 00:01:23.077
+Check existing log channels
+and their privacy settings first.
+
+00:01:23.680 --> 00:01:27.847
+Check Manage Channels, the ability
+to create and post in forums,
+
+00:01:27.847 --> 00:01:29.842
+and the staff roles from earlier.
+
+00:01:29.842 --> 00:01:33.920
+If you already have working
+destinations, review them first.
+
+00:01:34.513 --> 00:01:39.439
+On this example server we're ready,
+so we choose Generate Logs once.
+
+00:01:39.439 --> 00:01:43.787
+Read the result for created or
+reused channels and any warnings.
+
+00:01:44.380 --> 00:01:47.403
+Find the log categories at
+the bottom of the server.
+
+00:01:47.403 --> 00:01:49.524
+Check a regular player's view.
+
+00:01:49.524 --> 00:01:53.896
+Staff activity, ticket records
+and admin logs should be private.
+
+00:01:54.480 --> 00:01:59.141
+Return to Logs and Monitoring
+and open Forum Log Categories.
+
+00:01:59.141 --> 00:02:04.372
+Check which destinations exist before
+generating any additional forums.
+
+00:02:04.980 --> 00:02:09.218
+Use the forum selector to keep
+the categories you want, like Chat,
+
+00:02:09.218 --> 00:02:14.008
+Kills, and Admin. Check the refreshed
+list and the posts for each map.
+
+00:02:14.613 --> 00:02:17.471
+If you want in-game chat copied to Discord,
+
+00:02:17.471 --> 00:02:21.571
+go to /setup, ARK Integration,
+Live Game Chat.
+
+00:02:21.571 --> 00:02:24.331
+Tell players where
+their messages will appear.
+
+00:02:24.913 --> 00:02:29.572
+Pick a text channel. We're starting
+with a private game chat test channel
+
+00:02:29.572 --> 00:02:33.209
+so we can verify the relay
+before widening access.
+
+00:02:33.813 --> 00:02:36.900
+Send a new line in game
+after choosing the channel.
+
+00:02:36.900 --> 00:02:42.116
+Look for that line and its map name in
+Discord. Old chat won't be replayed.
+
+00:02:42.713 --> 00:02:48.089
+If the relay is quiet, check Live Logs
+first, then the destination permissions.
+
+00:02:48.089 --> 00:02:51.115
+To turn the relay off,
+clear the channel selection.

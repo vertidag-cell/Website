@@ -1,0 +1,132 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:03.620
+Before we link any maps,
+let's check the subscription
+
+00:00:03.620 --> 00:00:07.556
+and make sure legitimate admins
+won't be flagged by surprise.
+
+00:00:08.347 --> 00:00:13.484
+Run /subscribe as the owner in
+the Discord server you intend to upgrade.
+
+00:00:13.484 --> 00:00:16.215
+Each server has its own subscription.
+
+00:00:16.813 --> 00:00:18.538
+Choose View status first.
+
+00:00:18.538 --> 00:00:21.961
+If you already have active
+Premium, you can skip checkout.
+
+00:00:22.547 --> 00:00:25.558
+If you're upgrading,
+compare Monthly and Annual.
+
+00:00:25.558 --> 00:00:29.768
+Check the price, duration,
+and server before you choose a plan.
+
+00:00:30.380 --> 00:00:34.511
+Complete checkout through PayPal
+only if you intend to buy.
+
+00:00:34.511 --> 00:00:37.711
+Return to the panel
+and refresh the payment status.
+
+00:00:37.711 --> 00:00:40.800
+Don't pay twice if
+confirmation takes a moment.
+
+00:00:41.413 --> 00:00:46.862
+Now run /ark. This opens a private
+command center for ARK admins.
+
+00:00:46.862 --> 00:00:51.518
+We'll set up protection before staff
+use any in-game admin commands.
+
+00:00:52.113 --> 00:00:54.980
+Open ARK Guard. Start
+with the people who are
+
+00:00:54.980 --> 00:00:58.739
+actually authorized to run
+admin commands on these maps.
+
+00:00:59.347 --> 00:01:03.217
+Choose Trusted Admins and read
+the current auto-ban setting.
+
+00:01:03.217 --> 00:01:05.285
+This one deserves a pause.
+
+00:01:05.880 --> 00:01:09.849
+Unauthorized admin auto-ban
+can be on by default.
+
+00:01:09.849 --> 00:01:12.560
+An unlisted admin using an in-game command
+
+00:01:12.560 --> 00:01:15.587
+could be banned across your linked maps.
+
+00:01:16.180 --> 00:01:20.698
+For our review-first setup, if the button
+says On, click once to turn it off.
+
+00:01:20.698 --> 00:01:23.080
+If it's already off, leave it alone.
+
+00:01:23.680 --> 00:01:27.809
+Confirm the panel now says Off.
+Check the names already listed.
+
+00:01:27.809 --> 00:01:30.887
+Choose Add Admin for each missing operator.
+
+00:01:31.480 --> 00:01:36.091
+Enter their verified gamertag
+exactly as it appears in game.
+
+00:01:36.091 --> 00:01:39.196
+A nickname in Discord can
+be completely different.
+
+00:01:39.780 --> 00:01:43.419
+Read the list back. Pick the role
+that should receive alerts,
+
+00:01:43.419 --> 00:01:45.834
+or leave it clear for the server owner.
+
+00:01:45.834 --> 00:01:48.421
+Keep this list current as staff change.
+
+00:01:49.013 --> 00:01:52.123
+Back on ARK Guard, open Cheater Detection.
+
+00:01:52.123 --> 00:01:55.798
+There is a separate setting
+here for low gamerscore bans.
+
+00:01:56.380 --> 00:01:57.856
+Check its current state.
+
+00:01:57.856 --> 00:02:01.470
+We're leaving automatic enforcement
+off for this walkthrough.
+
+00:02:02.080 --> 00:02:06.464
+When a player is flagged, compare
+the supporting details with game logs,
+
+00:02:06.464 --> 00:02:09.178
+timing, and identity before acting.
+
+00:02:09.178 --> 00:02:12.127
+A signal alone doesn't establish cheating.

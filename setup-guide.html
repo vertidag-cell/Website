@@ -3,27 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>How to Set Up Arkoris — Step-by-Step Guide</title>
-    <meta name="description" content="Connect your Discord server and ARK cluster to Arkoris in a few simple steps. Most features are optional and can be enabled later." />
+    <title>Set up Arkoris | Video guide for ARK server owners</title>
+    <meta name="description" content="Watch the subtitled setup guide or jump to one of 24 tasks. Invite Arkoris, choose staff roles, connect Nitrado maps, publish a live board and test tickets." />
     <meta property="og:title" content="How to Set Up Arkoris" />
     <meta property="og:type" content="website" />
-    <meta property="og:description" content="Connect your Discord server and ARK cluster to Arkoris in a few simple steps. Most features are optional and can be enabled later." />
-    <meta property="og:url" content="https://arkoris.net/setup-guide.html" />
+    <meta property="og:description" content="Watch the subtitled setup guide or jump to one of 24 tasks. Invite Arkoris, choose staff roles, connect Nitrado maps, publish a live board and test tickets." />
+    <meta property="og:url" content="https://arkoris.net/setup-guide" />
     <meta property="og:site_name" content="Arkoris" />
-    <meta property="og:image" content="https://arkoris.net/assets/hero.png" />
+    <meta property="og:image" content="https://arkoris.net/assets/setup-video/cover.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="How to Set Up Arkoris — Step-by-Step Guide" />
-    <meta name="twitter:description" content="Connect your Discord server and ARK cluster to Arkoris in a few simple steps. Most features are optional and can be enabled later." />
-    <meta name="twitter:image" content="https://arkoris.net/assets/hero.png" />
-    <link rel="canonical" href="https://arkoris.net/setup-guide.html" />
+    <meta name="twitter:title" content="Set up Arkoris | Video guide for ARK server owners" />
+    <meta name="twitter:description" content="Watch the subtitled setup guide or jump to one of 24 tasks. Invite Arkoris, choose staff roles, connect Nitrado maps, publish a live board and test tickets." />
+    <meta name="twitter:image" content="https://arkoris.net/assets/setup-video/cover.jpg" />
+    <link rel="canonical" href="https://arkoris.net/setup-guide" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="icon" type="image/png" href="assets/logo.png?v=2" />
     <link rel="stylesheet" href="styles.css?v=58" />
     <link rel="stylesheet" href="lx-site.css?v=1" />
+    <link rel="stylesheet" href="/assets/setup-video/lesson.css?v=1" />
+    <script defer src="/assets/setup-video/lesson.js?v=1"></script>
   </head>
-  <body>
+  <body class="setup-page">
     <header class="navbar">
       <div class="container nav-inner">
         <a class="brand" href="index.html">
@@ -52,141 +54,131 @@
       </div>
     </header>
 
-    <section class="page-hero">
-      <div class="container">
-        <span class="eyebrow">Getting started</span>
-        <h1 data-word-reveal>How to Set Up Arkoris</h1>
-        <p class="lead">Get your Discord server and ARK cluster connected in a few simple steps. Most features are optional and can be enabled later — start with the basics and grow from there.</p>
-        <div style="margin-top:20px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center">
-          <a class="btn btn-primary" data-link="inviteBot" href="#">Invite the bot</a>
-          <a class="btn btn-ghost" data-link="dashboardLogin" href="#">Open Dashboard</a>
-          <a class="btn btn-outline" href="#step-9">Run Setup Check</a>
+    <main>
+      <div class="setup-shell setup-heading">
+        <div>
+          <h1>Set up Arkoris</h1>
+          <p>Follow the full video or jump to one task. Turn on <strong>Pause after each step</strong> to work alongside the guide.</p>
         </div>
-        <p style="margin-top:14px;font-size:.92rem;color:var(--text-muted)">In Discord, run <code>/setup</code> and work through the steps below in order.</p>
-      </div>
-    </section>
-
-    <!-- Steps -->
-    <section style="padding:8px 0 24px">
-      <div class="container">
-        <div class="section-head" data-animate>
-          <span class="eyebrow">The 9 steps</span>
-          <h2>From invite to live in minutes</h2>
-          <p>Each step explains what you're configuring and why. Required steps are marked; everything else is optional.</p>
-        </div>
-
-        <div class="steps" data-animate data-stagger style="max-width:1080px;margin:0 auto">
-          <div class="step" id="step-1">
-            <div class="step-num">1</div>
-            <h3>Invite Arkoris &amp; check permissions <span style="color:var(--danger)">· required</span></h3>
-            <p>Add the bot, then make sure its role sits <strong>above</strong> the roles it needs to manage, and that it can see and post in your channels.</p>
-            <ul class="pop-bullets">
-              <li>✅ Bot added to Discord</li>
-              <li>✅ Bot role positioned correctly (drag it high in Server Settings → Roles)</li>
-              <li>✅ Required permissions available · slash commands visible</li>
-            </ul>
-          </div>
-          <div class="step" id="step-2">
-            <div class="step-num">2</div>
-            <h3>Set owner, admin &amp; staff roles <span style="color:var(--danger)">· required</span></h3>
-            <p><strong>Owner</strong> roles control sensitive actions (wipes, resets, payments). <strong>Admin</strong> roles reach <code>/setup</code> and <code>/ark</code>. <strong>Staff</strong> roles handle tickets, moderation, polls, events, giveaways, grace timers and Cluster Alpha.</p>
-            <p>Configure in <code>/setup → 🎫 Tickets &amp; Staff → Staff Roles &amp; Permissions</code>.</p>
-          </div>
-          <div class="step" id="step-3">
-            <div class="step-num">3</div>
-            <h3>Connect Nitrado <span style="color:var(--text-muted)">· optional (ARK features)</span></h3>
-            <p>Paste your Nitrado token in <code>/setup → 🦖 ARK Integration → Nitrado Connection</code>, validate it, then link each ARK map. Game-chat relay and population tracking are <strong>configured automatically</strong> — no manual setup.</p>
-            <p style="font-size:.92rem;color:var(--text-muted)">Your token is encrypted at rest and never shown again after you save it.</p>
-          </div>
-          <div class="step" id="step-4">
-            <div class="step-num">4</div>
-            <h3>Generate recommended channels <span style="color:var(--text-muted)">· optional</span></h3>
-            <p>Preview, then one-click create: Discord audit logs, ARK forum logs, ticket categories, staff earnings forum, population board and announcements. Arkoris detects what already exists, so it never makes duplicates.</p>
-            <p><code>/setup → 📋 Logs &amp; Monitoring → Generate Logs</code> (preview first).</p>
-          </div>
-          <div class="step" id="step-5">
-            <div class="step-num">5</div>
-            <h3>Configure tickets <span style="color:var(--text-muted)">· optional</span></h3>
-            <p>Set the panel channel, staff roles, ticket categories, questions and transcripts in <code>/setup → 🎫 Tickets &amp; Staff → Ticket System</code>, then publish the panel. Every ticket gets a control row:</p>
-            <p style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;color:var(--text-muted)">[ Add Member ] [ Rename Ticket ] [ Close Ticket ]<br>[ Log Work ] [ Create Payment Link ] [ Export Transcript ]</p>
-            <p style="font-size:.88rem;color:var(--text-muted)">Staff rename; staff or the ticket owner close. Add Member, Log Work and Payment are staff-only.</p>
-          </div>
-          <div class="step" id="step-6">
-            <div class="step-num">6</div>
-            <h3>Publish the Player Hub <span style="color:var(--text-muted)">· optional</span></h3>
-            <p>A one-click panel your members use without learning commands: Population · My Rank · My Credits · Leaderboard · Submit Suggestion · Open Ticket.</p>
-          </div>
-          <div class="step" id="step-7">
-            <div class="step-num">7</div>
-            <h3>Optional community features</h3>
-            <p>Enable any of: welcome messages, auto-roles, levels &amp; XP, credits, hype rewards, suggestions, polls, events, giveaways, sticky messages, role menus and Cluster Alpha — all under <code>/setup → 🏠 Discord Server</code>.</p>
-          </div>
-          <div class="step" id="step-8">
-            <div class="step-num">8</div>
-            <h3>Optional payments &amp; branding <span style="color:var(--text-muted)">· premium</span></h3>
-            <p>Subscription, premium branding, PayPal/Stripe and the public directory live under <code>/setup → 💳 Payments &amp; Branding</code>. Enter payment secrets on the <a data-link="dashboardLogin" href="#">web dashboard</a> — never in a public Discord channel.</p>
-            <p style="font-size:.9rem;color:var(--text-muted)"><strong>Webhook endpoint (auto-confirms payments):</strong> the Payments panel shows your bot's <strong>Webhook URL</strong> for each provider. Copy it and add it as an endpoint:
-            <br>• <strong>Stripe</strong> → Developers → Webhooks → <em>Add endpoint</em> → paste <code>…/webhooks/stripe</code>, select event <code>checkout.session.completed</code>, then paste the <code>whsec_…</code> <em>Signing secret</em> back into <code>/setup</code>.
-            <br>• <strong>PayPal</strong> → Developer Dashboard → Webhooks → paste <code>…/webhooks/paypal</code>, subscribe to <code>PAYMENT.CAPTURE.COMPLETED</code>, then paste the Webhook ID back into <code>/setup</code>.</p>
-          </div>
-          <div class="step" id="step-9">
-            <div class="step-num">9</div>
-            <h3>Run the final setup check <span style="color:var(--danger)">· recommended</span></h3>
-            <p><code>/setup → ✅ Review Configuration</code> validates permissions, roles, channels, ticket panel, Nitrado token, linked maps, chat relay, population tracking, ARK logs, webhooks, background jobs and published panels.</p>
-            <p style="font-size:.92rem;color:var(--text-muted)">Results show ✅ working · ⚠ recommended · ❌ must fix · ⚪ optional.</p>
-          </div>
+        <div class="setup-actions">
+          <a class="btn btn-ghost" href="#instructions">Written steps ↓</a>
+          <a class="btn btn-ghost" href="#help">Quick fixes</a>
         </div>
       </div>
-    </section>
+      <section id="watch" class="setup-shell lg" data-assets="/assets/setup-video/" aria-label="Video setup guide">
+        <noscript>
+          <p>Enable JavaScript for searchable video chapters. You can also <a href="/assets/setup-video/transcript.txt">read the complete transcript</a> or follow the written steps below.</p>
+        </noscript>
+      </section>
 
-    <!-- Troubleshooting -->
-    <section style="padding-top:0">
-      <div class="container">
-        <div class="section-head" data-animate>
-          <span class="eyebrow">Troubleshooting</span>
-          <h2>Common issues &amp; quick fixes</h2>
-        </div>
-        <div class="why-grid">
-          <div class="why-card"><h3>Bot commands are missing</h3><p>The bot was invited without the <code>applications.commands</code> scope, or commands haven't synced yet. Re-invite with the link on this site and wait a minute.</p></div>
-          <div class="why-card"><h3>Bot cannot create channels</h3><p>Its role is too low or lacks Manage Channels. Drag the Arkoris role higher in Server Settings → Roles.</p></div>
-          <div class="why-card"><h3>Tickets do not work</h3><p>Publish the ticket panel and set staff roles in Tickets &amp; Staff. Use Permission Repair if access looks wrong.</p></div>
-          <div class="why-card"><h3>Nitrado connection failed</h3><p>Re-paste the token in ARK Integration → Nitrado Connection and click Validate. Tokens expire — generate a fresh one if needed.</p></div>
-          <div class="why-card"><h3>Chat relay is offline</h3><p>Check the relay channel in ARK Integration → Game-Chat Relay and that the linked map is online.</p></div>
-          <div class="why-card"><h3>Population board not updating</h3><p>Re-publish the board from ARK Integration → Population &amp; Live Boards; confirm the map is linked and online.</p></div>
-          <div class="why-card"><h3>Payment provider incomplete</h3><p>Finish PayPal/Stripe config on the dashboard (client id, secret, webhook). The Review check flags exactly what's missing.</p></div>
-          <div class="why-card"><h3>Webhook is failing</h3><p>Confirm the webhook URL is set in your PayPal/Stripe dashboard and matches the one shown in Payment Providers.</p></div>
-        </div>
-      </div>
-    </section>
+      <section class="setup-shell setup-notes" id="instructions">
+        <h2>Written setup guide</h2>
+        <p>Start with the invite and staff access. Then choose the features your server needs. Each timestamp opens that part of the video.</p>
+        <article class="setup-row" id="step-1" data-topics="install">
+          <span class="setup-number">01</span>
+          <div class="setup-copy">
+            <h3>Add Arkoris to Discord</h3>
+            <p>Use the <a data-link="inviteBot" href="#">bot invite</a> with the owner account or an account that can manage the destination server. Check the server name before authorizing Arkoris.</p>
+            <p>In <strong>Server Settings → Roles</strong>, put Arkoris above the roles it will assign. Leave sensitive roles higher. Check that the bot can read and post in the channels you plan to use. As an administrator, run <code>/setup</code> in your own server.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for add arkoris to discord"></div>
+        </article>
+        <article class="setup-row" id="step-2" data-topics="staff pay">
+          <span class="setup-number">02</span>
+          <div class="setup-copy">
+            <h3>Choose who can help</h3>
+            <p>Open <code>/setup</code> → <strong>Tickets &amp; Staff → Staff Roles &amp; Permissions</strong>. Give owner access only to people who need the most sensitive controls. Assign admin and staff access separately.</p>
+            <p>Check the result with a helper and an ordinary member. If you use <strong>Staff Pay</strong>, choose a private location where only the right people can see earnings.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for choose who can help"></div>
+        </article>
+        <article class="setup-row" id="step-3" data-topics="premium guard nitrado">
+          <span class="setup-number">03</span>
+          <div class="setup-copy">
+            <h3>Connect your ARK maps</h3>
+            <p>Linking a Nitrado account requires <a href="pricing.html">Premium</a> on this Discord server. For a free population check, skip to <a href="#step-6">step 6</a>.</p>
+            <p><strong>Before using in-game admin commands</strong>, have the owner open <code>/ark</code> → <strong>ARK Guard → Trusted Admins</strong>. Auto-ban can be on by default. Switch it off during setup, add verified gamertags and review the setting with your team.</p>
+            <p>In <code>/setup</code> → <strong>ARK Integration → Nitrado &amp; Maps</strong>, choose <strong>Enter Token 1</strong> for the first account. Stop screen sharing and enter the token only in the private form. Choose <strong>Select Maps</strong>, pick your maps and press <strong>Save Selection</strong>. Confirm their names under <strong>View Linked Maps</strong>.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for connect your ark maps"></div>
+        </article>
+        <article class="setup-row" id="step-4" data-topics="logs chat">
+          <span class="setup-number">04</span>
+          <div class="setup-copy">
+            <h3>Check game logs and chat</h3>
+            <p>Use <code>/setup</code> → <strong>Review Configuration</strong> to check that each linked map supplies recent game logs. Decide which channels are for staff and which players may read.</p>
+            <p>Under <strong>Logs &amp; Monitoring</strong>, check existing destinations first. <strong>Generate Logs can create channels immediately.</strong> Review access as an ordinary member before sharing records.</p>
+            <p>For a chat relay, open <strong>ARK Integration → Live Game Chat</strong>. Choose the right destination, send one test line in game and check that it appears only where intended.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for check game logs and chat"></div>
+        </article>
+        <article class="setup-row" id="step-5" data-topics="tickets">
+          <span class="setup-number">05</span>
+          <div class="setup-copy">
+            <h3>Open a private support ticket</h3>
+            <p>With Premium, open <code>/setup</code> → <strong>Tickets &amp; Staff → Ticket System</strong>. Choose a panel channel that players can read. Start with one ticket option, assign its staff role and add the questions staff need.</p>
+            <p>Set a private transcript destination. Publish the panel and have a member open a test ticket. Confirm a helper can respond and another member cannot see it. Close it and check the transcript.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for open a private support ticket"></div>
+        </article>
+        <article class="setup-row" id="step-6" data-topics="pop lookup boards">
+          <span class="setup-number">06</span>
+          <div class="setup-copy">
+            <h3>Check population and post a live board</h3>
+            <p>For a free count, run <code>/pop view</code>. Choose your game and platform, then select a cluster if you know it. No Nitrado token is needed.</p>
+            <p>For a Premium live status board, open the destination channel first. Run <code>/ark</code> → <strong>Live Boards</strong> and select the board you want. Confirm the map names and check the message as a regular member. Keep player lookups in a staff channel.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for check population and post a live board"></div>
+        </article>
+        <article class="setup-row" id="step-7" data-topics="welcome autoroles roles xp suggestions tribes">
+          <span class="setup-number">07</span>
+          <div class="setup-copy">
+            <h3>Welcome players and set up roles</h3>
+            <p>Open <code>/setup</code> → <strong>Discord Server</strong>. Choose <strong>Welcome &amp; Auto-Roles</strong> to greet new players and assign a basic member role. Test one join before enabling more options.</p>
+            <p>Use <strong>Role Menus</strong> for optional roles and <strong>Levels &amp; XP</strong> for rewards. Check that members cannot grant themselves staff access. Choose a suggestions channel if you want player feedback.</p>
+            <p>For tribe standings, go to <strong>ARK Integration → Cluster Alpha</strong>. Check the season and destination before posting.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for welcome players and set up roles"></div>
+        </article>
+        <article class="setup-row" id="step-8" data-topics="paypal stripe orders store branding">
+          <span class="setup-number">08</span>
+          <div class="setup-copy">
+            <h3>Test payments, your store and branding</h3>
+            <p>If you sell items, use <code>/setup</code> → <strong>Payments &amp; Branding → Payment Providers</strong>. Work in the provider’s test environment. Keep real credentials out of chat and screenshots.</p>
+            <p>Check that the test order matches the provider’s record before delivering anything. Try one credit item with the store closed to the public. Check what the buyer sees in <code>/orders</code> and how staff complete delivery.</p>
+            <p>Preview your server name, logo and colours under <strong>Branding</strong> before saving.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for test payments, your store and branding"></div>
+        </article>
+        <article class="setup-row" id="step-9" data-topics="checks">
+          <span class="setup-number">09</span>
+          <div class="setup-copy">
+            <h3>Run the final checks</h3>
+            <p>Open <code>/setup</code> → <strong>Review Configuration</strong>. Resolve issues for the features you enabled and run the check again.</p>
+            <p>As a member, check the welcome message, roles, board and ticket access. As a helper, check private logs and transcripts. As the owner, confirm that only trusted people can reach sensitive controls.</p>
+          </div>
+          <div class="setup-times" aria-label="Video timestamps for run the final checks"></div>
+        </article>
+      </section>
 
-    <!-- FAQ -->
-    <section style="padding-top:0">
-      <div class="container">
-        <div class="section-head" data-animate>
-          <span class="eyebrow">FAQ</span>
-          <h2>Quick answers</h2>
-        </div>
-        <div class="why-grid">
-          <div class="why-card"><h3>What's required to start?</h3><p>Just invite the bot and set your roles. Everything else is optional.</p></div>
-          <div class="why-card"><h3>Is Nitrado required?</h3><p>Only for ARK features (player tracking, logs, wipes, ARK Guard). The community tools work without it.</p></div>
-          <div class="why-card"><h3>Are PayPal &amp; Stripe optional?</h3><p>Yes — only needed if you take payments. Enter secrets on the dashboard.</p></div>
-          <div class="why-card"><h3>Can I configure features later?</h3><p>Yes. Enable modules any time from <code>/setup</code>; nothing has to be done up front.</p></div>
-          <div class="why-card"><h3>Who can use <code>/setup</code>?</h3><p>Guild owner and configured admin roles only.</p></div>
-          <div class="why-card"><h3>Who can use <code>/ark</code>?</h3><p>Admins; sensitive actions (wipes, password, cluster id, resets) are owner-only.</p></div>
-          <div class="why-card"><h3>Can regular players view credits?</h3><p>Yes — their own balance and history via <code>/credit balance</code> and <code>/credit history</code>. Only staff can give or remove.</p></div>
-          <div class="why-card"><h3>Who can rename a ticket?</h3><p>Staff only. Ticket owners can close their ticket but not rename it.</p></div>
-          <div class="why-card"><h3>How do I reset a season?</h3><p><code>/ark → ♻ Season &amp; Data</code> — owner-only, with typed confirmation and an audit log.</p></div>
-          <div class="why-card"><h3>How do I wipe ARK maps safely?</h3><p><code>/ark → 🎛 Server Operations → Wipe Management</code>. Use <strong>Dry run</strong> first — it shows exactly what would change (one shared cluster id across selected maps) with no changes made.</p></div>
-        </div>
-      </div>
-    </section>
+      <section class="setup-shell setup-notes setup-help" id="help">
+        <h2>Quick fixes</h2>
+        <details><summary>Why can’t I see /setup?</summary><p>Check that you’re in the Discord where you invited Arkoris. Use an admin account in a channel that allows application commands. If the bot is missing, use the invitation on this page.</p></details>
+        <details><summary>Why won’t Arkoris assign a role?</summary><p>Check Manage Roles and the role order in Server Settings. Arkoris can only assign lower roles that it can manage. Try an ordinary member role first.</p></details>
+        <details><summary>Why isn’t my Nitrado map listed?</summary><p>Check Premium on the correct Discord, the account that owns the service and the maps saved in <strong>View Linked Maps</strong>. Reopen <strong>Select Maps</strong> if you missed one. Never send a token to support.</p></details>
+        <details><summary>Why has my board stopped updating?</summary><p>Check that the map is linked, online and reporting data. Confirm Arkoris can still view and post in the board channel. Allow a few minutes for a refresh before posting another board.</p></details>
+        <details><summary>Why is live chat empty?</summary><p>Check the map’s game log for a recent chat line, then verify the destination under <strong>ARK Integration → Live Game Chat</strong>. A relay needs an incoming chat event to display.</p></details>
+        <details><summary>Why can’t my staff see a ticket?</summary><p>Check the staff role for that specific ticket option, the member’s assigned roles and channel access. Test with a new ticket. Keep the transcript channel private.</p></details>
+        <details><summary>My test payment is pending. What should I check?</summary><p>Match the order with the provider’s test record. Check that the webhook destination and credentials belong to the same test environment. Keep payment details and secrets out of public support channels.</p></details>
+        <details><summary>What should I include in a support request?</summary><p>Tell the <a data-link="supportDiscord" href="support.html">support team</a> which command you ran, roughly when it happened, your time zone and what you expected. Crop any private details from screenshots.</p></details>
+      </section>
+    </main>
 
     <section class="cta-section">
       <div class="container">
         <div class="cta-panel" data-animate>
-          <span class="eyebrow">Ready?</span>
-          <h2>Set up your server now</h2>
-          <p>Invite Arkoris, run <code>/setup</code>, and follow the steps above. You can do everything from Discord or the web dashboard.</p>
+          <h2>Try it in your Discord</h2>
+          <p>Invite Arkoris and run <code>/setup</code> as an administrator. Keep this guide open while you work.</p>
           <div class="cta-actions">
             <a class="btn btn-primary btn-lg" data-link="inviteBot" href="#">Invite the Bot</a>
             <a class="btn btn-ghost btn-lg" data-link="dashboardLogin" href="#">Open Dashboard</a>

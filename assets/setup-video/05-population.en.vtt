@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:04.409
+Now for the first ARK test.
+Anyone can look up public
+
+00:00:04.409 --> 00:00:08.683
+population data without giving
+Arkoris a Nitrado token.
+
+00:00:09.480 --> 00:00:13.733
+In a channel where players can
+use commands, type /pop view.
+
+00:00:13.733 --> 00:00:18.052
+Choose the game first. Our
+example runs Survival Ascended.
+
+00:00:18.646 --> 00:00:21.394
+Choose a platform, even for Ascended.
+
+00:00:21.394 --> 00:00:24.064
+Ascended uses crossplay results.
+
+00:00:24.064 --> 00:00:28.190
+For Survival Evolved, the platform
+actually narrows your search.
+
+00:00:28.780 --> 00:00:33.440
+Enter Northstar in the optional
+cluster field, then send the command.
+
+00:00:33.440 --> 00:00:36.588
+Use a distinctive part
+of your own server name.
+
+00:00:37.180 --> 00:00:40.525
+Leaving the field empty can
+return a different cluster.
+
+00:00:40.525 --> 00:00:45.420
+If several results match, choose
+the correct one and compare the map names.
+
+00:00:46.013 --> 00:00:49.162
+Click Map Breakdown.
+On our example cluster,
+
+00:00:49.162 --> 00:00:53.298
+Ragnarok has thirty-eight players,
+and The Island has twenty-two.
+
+00:00:53.298 --> 00:00:55.689
+That's sixty across both maps.
+
+00:00:56.280 --> 00:00:59.952
+Check the update time
+and capacity as well as the count.
+
+00:00:59.952 --> 00:01:04.600
+If a reading looks old, refresh
+before you report a map as empty.
+
+00:01:05.180 --> 00:01:10.050
+For a trend, use /pop chart.
+Choose game, platform, and cluster.
+
+00:01:10.050 --> 00:01:13.512
+Set a time frame, like
+the past twenty-four hours.
+
+00:01:14.113 --> 00:01:19.024
+A new or untracked cluster might have
+too little history to draw a chart.
+
+00:01:19.024 --> 00:01:23.181
+Try a wider time frame or check
+again after more readings.
+
+00:01:23.780 --> 00:01:29.302
+If all you need is Discord onboarding and
+public counts, jump to the final checks.
+
+00:01:29.302 --> 00:01:32.576
+We'll connect private server
+data in the next chapters.

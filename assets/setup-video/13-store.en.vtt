@@ -1,0 +1,161 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:04.493
+Let's build one example product
+without charging real money.
+
+00:00:04.493 --> 00:00:08.366
+We'll use server credits, then
+finish the look of the server.
+
+00:00:09.180 --> 00:00:12.037
+From your server dashboard
+choose Store Manager.
+
+00:00:12.037 --> 00:00:16.793
+This opens a separate workspace
+for products, orders, and store settings.
+
+00:00:17.380 --> 00:00:19.997
+Check the server name and open Settings.
+
+00:00:19.997 --> 00:00:23.089
+We'll leave Store open
+switched off while we set up.
+
+00:00:23.680 --> 00:00:28.059
+For this example, switch Accept
+money off and Accept credits on.
+
+00:00:28.059 --> 00:00:32.927
+Only use credits if your community already
+has a way for players to earn them.
+
+00:00:33.514 --> 00:00:37.294
+Give the store a recognizable
+title, set its currency,
+
+00:00:37.294 --> 00:00:41.403
+and describe what you offer.
+Check the custom link for spelling.
+
+00:00:42.014 --> 00:00:46.815
+Store Test mode allows free checkout.
+Keep it off on a public shop.
+
+00:00:46.815 --> 00:00:51.827
+If you use it, use a separate test
+environment with harmless test products.
+
+00:00:52.414 --> 00:00:56.911
+Save settings. Reopen them
+to confirm the shop is still closed
+
+00:00:56.911 --> 00:00:59.616
+and the intended payment
+options were saved.
+
+00:01:00.214 --> 00:01:02.519
+Choose Products, then Add product.
+
+00:01:02.519 --> 00:01:07.698
+If you want categories, create those
+under Categories first. We'll use Kits.
+
+00:01:08.280 --> 00:01:12.764
+Name the product Starter Kit.
+List exactly what a player receives,
+
+00:01:12.764 --> 00:01:16.959
+where to redeem it, and how long
+staff delivery usually takes.
+
+00:01:17.547 --> 00:01:21.996
+We'll put five hundred in Price,
+credits, and leave the money field blank.
+
+00:01:21.996 --> 00:01:25.947
+Check the two boxes carefully.
+They use different units.
+
+00:01:26.547 --> 00:01:31.188
+Under How it's delivered, select
+Code in ticket for a staff handoff.
+
+00:01:31.188 --> 00:01:35.432
+A Discord role is the other
+option for a role-based purchase.
+
+00:01:36.014 --> 00:01:38.762
+Set stock and a per-user limit if needed.
+
+00:01:38.762 --> 00:01:41.585
+Review Visible in store before saving.
+
+00:01:41.585 --> 00:01:44.994
+Keep the storefront closed
+until the test is complete.
+
+00:01:45.580 --> 00:01:50.227
+Click Add product. Reopen it
+from Products and confirm the price,
+
+00:01:50.227 --> 00:01:52.155
+delivery type, and stock.
+
+00:01:52.155 --> 00:01:55.425
+Make sure Support knows
+how to handle a redemption.
+
+00:01:56.014 --> 00:01:59.125
+Here's a separate example
+of a store with orders.
+
+00:01:59.125 --> 00:02:02.444
+Open Orders and filter for Needs delivery.
+
+00:02:02.444 --> 00:02:05.670
+Match the order and redemption
+to the right customer.
+
+00:02:06.280 --> 00:02:09.446
+A payment and a handoff
+are two different steps.
+
+00:02:09.446 --> 00:02:13.677
+Verify the items were handed over
+before marking delivery complete.
+
+00:02:13.677 --> 00:02:16.370
+Check that the order status changes.
+
+00:02:16.980 --> 00:02:21.650
+When you're ready, double-check Test
+mode is off. Turn Store open on,
+
+00:02:21.650 --> 00:02:25.697
+save, and inspect the public link
+as a player before sharing it.
+
+00:02:26.280 --> 00:02:29.795
+Back on the main server
+dashboard, open Branding.
+
+00:02:29.795 --> 00:02:33.719
+This changes how Arkoris
+messages look in your community.
+
+00:02:34.314 --> 00:02:37.286
+Choose a primary color with good contrast.
+
+00:02:37.286 --> 00:02:41.533
+Add a short footer so players can
+tell which cluster sent the message.
+
+00:02:42.114 --> 00:02:47.879
+Check the live preview, save changes,
+then open a fresh bot response in Discord.
+
+00:02:47.879 --> 00:02:51.507
+Check that your footer and accent
+are readable on mobile.

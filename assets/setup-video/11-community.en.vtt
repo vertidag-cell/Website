@@ -1,0 +1,138 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:04.245
+We've covered the core setup.
+Here are three extra workflows
+
+00:00:04.245 --> 00:00:07.361
+for communities with active
+players and a staff team.
+
+00:00:08.180 --> 00:00:14.025
+For player feedback, open /setup,
+Discord Server, Suggestions and Polls.
+
+00:00:14.025 --> 00:00:16.889
+We'll give suggestions a dedicated home.
+
+00:00:17.480 --> 00:00:20.792
+Select a readable text
+channel called suggestions.
+
+00:00:20.792 --> 00:00:25.766
+Arkoris can post instructions there,
+so check that the channel is ready.
+
+00:00:26.347 --> 00:00:29.986
+Run /suggest and send a harmless idea.
+
+00:00:29.986 --> 00:00:31.907
+Check that the post lands in suggestions
+
+00:00:31.907 --> 00:00:35.474
+and is visible to the people
+you want to hear from.
+
+00:00:36.080 --> 00:00:37.742
+For a competitive season,
+
+00:00:37.742 --> 00:00:41.744
+open /setup in the channel
+where the leaderboard should go.
+
+00:00:41.744 --> 00:00:45.177
+Choose ARK Integration, then Cluster Alpha.
+
+00:00:45.780 --> 00:00:50.891
+In Settings, check the board title, update
+interval, and how many tribes appear.
+
+00:00:50.891 --> 00:00:53.999
+Save the settings before
+adding your first tribe.
+
+00:00:54.580 --> 00:00:59.518
+We're calling this Northstar Season One,
+with a five minute update interval.
+
+00:00:59.518 --> 00:01:03.826
+Use a name players can distinguish
+from last season's standings.
+
+00:01:04.414 --> 00:01:07.130
+Use Create Tribe for an approved entry.
+
+00:01:07.130 --> 00:01:11.564
+Gather a team name, map, and an area
+the team is happy to share.
+
+00:01:12.147 --> 00:01:16.936
+Fill in the name, map, and area.
+Avoid private base coordinates.
+
+00:01:16.936 --> 00:01:21.404
+Use zero starting points unless
+your published rules say otherwise.
+
+00:01:22.014 --> 00:01:23.522
+Check the current channel.
+
+00:01:23.522 --> 00:01:27.161
+Choose Post Leaderboard,
+then verify the public entry.
+
+00:01:27.161 --> 00:01:31.572
+For scoring, use Add Points,
+pick a tribe, and record a reason.
+
+00:01:32.180 --> 00:01:35.680
+If your team tracks
+compensation, open /setup,
+
+00:01:35.680 --> 00:01:38.579
+Tickets and Staff, then Staff Pay.
+
+00:01:38.579 --> 00:01:42.025
+Agree on the rates and currency
+with your team first.
+
+00:01:42.614 --> 00:01:45.915
+Choose a restricted earnings
+forum or text channel.
+
+00:01:45.915 --> 00:01:48.044
+Select your team's currency.
+
+00:01:48.044 --> 00:01:51.313
+Confirm regular members
+can't see these records.
+
+00:01:51.914 --> 00:01:55.292
+Use Add or edit tiers
+and pick one staff role.
+
+00:01:55.292 --> 00:01:59.527
+Start with Support. That opens
+the tier for the selected role.
+
+00:02:00.114 --> 00:02:03.894
+Choose Edit fields. Check
+the priority, basic, medium,
+
+00:02:03.894 --> 00:02:07.681
+and advanced ticket rates,
+plus any auction percentage.
+
+00:02:07.681 --> 00:02:10.009
+Use your own agreed values.
+
+00:02:10.614 --> 00:02:15.052
+Submit and review the tier.
+Event rates have separate settings.
+
+00:02:15.052 --> 00:02:18.607
+Check the first legitimate work
+log against the agreed rate
+
+00:02:18.607 --> 00:02:20.579
+before relying on the totals.

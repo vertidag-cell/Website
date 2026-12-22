@@ -1,0 +1,123 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:03.257
+Sign in to Discord as the server owner.
+
+00:00:03.257 --> 00:00:07.572
+Keep the desktop app
+and your browser open side by side.
+
+00:00:08.380 --> 00:00:12.757
+In your server, use the plus beside
+a category to create a text channel.
+
+00:00:12.757 --> 00:00:16.129
+We'll use welcome, get
+roles, and server status.
+
+00:00:16.714 --> 00:00:19.724
+Create a private staff
+channel called bot setup.
+
+00:00:19.724 --> 00:00:24.723
+Let only trusted staff in. We'll
+give Arkoris access after the invite.
+
+00:00:25.314 --> 00:00:30.034
+In your browser, go to Arkoris.net.
+Click Invite Arkoris.
+
+00:00:30.034 --> 00:00:32.751
+Invite Bot in the header is another way in.
+
+00:00:33.347 --> 00:00:37.627
+On Discord's authorization screen,
+check the signed-in account.
+
+00:00:37.627 --> 00:00:41.872
+Choose the option to add the app
+to a server if Discord asks.
+
+00:00:42.480 --> 00:00:46.693
+Select Northstar ARK in this example.
+If your server is missing,
+
+00:00:46.693 --> 00:00:51.320
+check that the account owns it or
+has Manage Server. Then continue.
+
+00:00:51.914 --> 00:00:55.349
+Read through the permissions
+and confirm the server again.
+
+00:00:55.349 --> 00:00:57.538
+When you're comfortable with the request,
+
+00:00:57.538 --> 00:01:00.747
+choose Authorize and complete
+any verification.
+
+00:01:01.347 --> 00:01:05.237
+Back in Discord, open the server
+menu and choose Server Settings,
+
+00:01:05.237 --> 00:01:08.487
+then Roles. Find the new Arkoris role.
+
+00:01:09.080 --> 00:01:12.240
+Drag Arkoris above
+the roles it will assign.
+
+00:01:12.240 --> 00:01:16.777
+Here it needs to sit above Survivor
+and Events. Save your changes.
+
+00:01:17.380 --> 00:01:20.449
+A bot can only manage roles below its own.
+
+00:01:20.449 --> 00:01:25.224
+Leave sensitive roles out of any
+automatic or self-service selection.
+
+00:01:25.814 --> 00:01:27.652
+Edit the bot setup channel.
+
+00:01:27.652 --> 00:01:31.187
+Under Permissions, add Arkoris
+and check View Channel,
+
+00:01:31.187 --> 00:01:35.194
+Send Messages, and Embed
+Links. Save any changes.
+
+00:01:35.780 --> 00:01:39.931
+Back in server roles, check
+Manage Roles for role assignment
+
+00:01:39.931 --> 00:01:42.717
+and Manage Channels for channel creation.
+
+00:01:42.717 --> 00:01:46.196
+Review those permissions
+before turning on automation.
+
+00:01:46.780 --> 00:01:49.264
+Go to bot setup and type /help.
+
+00:01:49.264 --> 00:01:53.850
+Select the Arkoris command from Discord's
+suggestions and press Enter.
+
+00:01:53.850 --> 00:01:55.427
+Look for its reply.
+
+00:01:56.014 --> 00:01:59.375
+If nothing appears, check
+the app is in this server,
+
+00:01:59.375 --> 00:02:02.667
+and that your role can use
+application commands here.
+
+00:02:02.667 --> 00:02:04.849
+Give commands a moment to sync.

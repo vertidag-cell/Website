@@ -1,0 +1,164 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:03.442
+Now we'll connect the account
+that owns our maps.
+
+00:00:03.442 --> 00:00:08.169
+Pause any screen share or recording
+before you open a real token.
+
+00:00:08.980 --> 00:00:12.271
+Sign in at server dot Nitrado dot net.
+
+00:00:12.271 --> 00:00:16.989
+Under My Services, confirm that
+you can see both game servers.
+
+00:00:16.989 --> 00:00:19.627
+Note which names belong to this cluster.
+
+00:00:20.213 --> 00:00:25.697
+Open the account menu, find the Developer
+Portal, and look for Long Life Tokens.
+
+00:00:25.697 --> 00:00:29.165
+The exact location can vary
+with the account layout.
+
+00:00:29.746 --> 00:00:34.920
+Give the token a recognizable
+description, like Northstar Arkoris.
+
+00:00:34.920 --> 00:00:38.564
+Choose the service access needed
+to read your game servers.
+
+00:00:38.564 --> 00:00:41.121
+Leave unrelated permissions off.
+
+00:00:41.713 --> 00:00:46.329
+Generate the token and copy it
+privately. Treat it like a password.
+
+00:00:46.329 --> 00:00:50.373
+Never paste it into chat,
+a support ticket, or a screenshot.
+
+00:00:50.980 --> 00:00:53.559
+Go back to Discord as the server owner.
+
+00:00:53.559 --> 00:00:56.683
+Run /setup and choose ARK Integration.
+
+00:00:57.280 --> 00:01:01.024
+Select Nitrado and Maps.
+You'll see two account slots.
+
+00:01:01.024 --> 00:01:02.887
+We're only using the first.
+
+00:01:03.480 --> 00:01:07.586
+Choose Enter Token One.
+If you see Premium required,
+
+00:01:07.586 --> 00:01:12.250
+check the subscription for this exact
+Discord server before going any further.
+
+00:01:12.846 --> 00:01:18.001
+Paste the token only into the Nitrado
+API Token field in the private form.
+
+00:01:18.001 --> 00:01:21.919
+Our example hides the value.
+Your screen may show it.
+
+00:01:22.513 --> 00:01:26.526
+Submit once. Arkoris checks
+the token before saving it.
+
+00:01:26.526 --> 00:01:28.989
+Wait for the setup panel to come back.
+
+00:01:29.580 --> 00:01:32.881
+Look for a connected first
+account and a masked token.
+
+00:01:32.881 --> 00:01:37.813
+Avoid View Token during a screen
+share. It can reveal the full value.
+
+00:01:38.413 --> 00:01:42.846
+Click Refresh Services if a map
+is missing or you just rented it.
+
+00:01:42.846 --> 00:01:47.901
+A second account uses Add Token Two,
+only if you actually have one.
+
+00:01:48.513 --> 00:01:53.389
+Choose Select Maps. Having an account
+connected is only the first step.
+
+00:01:53.389 --> 00:01:57.395
+You still need to choose which
+services this Discord should manage.
+
+00:01:57.980 --> 00:02:03.219
+Match both the map and service name.
+Select The Island and Ragnarok.
+
+00:02:03.219 --> 00:02:06.422
+We're leaving out a staging
+server on the same account.
+
+00:02:07.013 --> 00:02:11.047
+Check every selection, including
+any older maps you want to keep.
+
+00:02:11.047 --> 00:02:14.448
+Press Save Selection once,
+and let the bot finish.
+
+00:02:15.046 --> 00:02:19.132
+Look for Linked Maps Saved.
+Confirm there are exactly two entries
+
+00:02:19.132 --> 00:02:22.578
+and compare their service
+numbers against the host.
+
+00:02:22.578 --> 00:02:25.786
+Player tracking fills in
+as people come online.
+
+00:02:26.380 --> 00:02:31.478
+Return to the setup panel and choose
+View Linked Maps to audit the saved list.
+
+00:02:31.478 --> 00:02:35.439
+Removing a token also
+disconnects that account's maps.
+
+00:02:36.046 --> 00:02:41.775
+If validation fails, check whether the
+token was revoked or copied incompletely.
+
+00:02:41.775 --> 00:02:45.079
+If validation succeeds
+but the list is wrong,
+
+00:02:45.079 --> 00:02:47.920
+check account ownership and service access.
+
+00:02:48.513 --> 00:02:52.474
+If you accidentally share
+a token, revoke it at Nitrado,
+
+00:02:52.474 --> 00:02:56.444
+create a replacement, and update
+that account in Arkoris.
+
+00:02:56.444 --> 00:02:58.858
+Recheck the linked maps afterwards.

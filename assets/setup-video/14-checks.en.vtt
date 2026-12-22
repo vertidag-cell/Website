@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:03.378
+Let's do one last pass.
+You'll know what works,
+
+00:00:03.378 --> 00:00:06.933
+what's optional, and what
+to include if you need support.
+
+00:00:07.747 --> 00:00:11.620
+Open /setup again and click
+Review Configuration.
+
+00:00:11.620 --> 00:00:13.850
+Read each line in the result.
+
+00:00:13.850 --> 00:00:17.505
+Check both the message and any
+suggested route under it.
+
+00:00:18.113 --> 00:00:22.371
+A red cross needs attention.
+A yellow warning needs review.
+
+00:00:22.371 --> 00:00:24.650
+Green is a successful check.
+
+00:00:24.650 --> 00:00:28.932
+Gray marks an optional item,
+like payments on a free community.
+
+00:00:29.513 --> 00:00:33.222
+In our example, one map
+isn't producing game events.
+
+00:00:33.222 --> 00:00:35.711
+We check the host's game log settings,
+
+00:00:35.711 --> 00:00:38.424
+then send another test message on that map.
+
+00:00:39.013 --> 00:00:41.975
+After the next log read,
+press Re-run Check.
+
+00:00:41.975 --> 00:00:45.539
+If you need a new panel, open /setup again.
+
+00:00:45.539 --> 00:00:48.231
+Compare the same line before and after.
+
+00:00:48.813 --> 00:00:52.289
+Both maps now show readable
+logs in this example.
+
+00:00:52.289 --> 00:00:54.664
+The report checks configuration.
+
+00:00:54.664 --> 00:00:58.533
+A real user test tells you
+whether the experience works.
+
+00:00:59.113 --> 00:01:01.683
+With a regular member, verify welcome,
+
+00:01:01.683 --> 00:01:05.475
+the Survivor role, the Events
+toggle, and /pop view.
+
+00:01:05.475 --> 00:01:09.150
+Check they can't see staff logs
+or another person's ticket.
+
+00:01:09.747 --> 00:01:13.217
+With a helper, open
+and close a sample report.
+
+00:01:13.217 --> 00:01:16.100
+Confirm the transcript arrives privately
+
+00:01:16.100 --> 00:01:20.330
+and that the helper has no
+unnecessary administrative access.
+
+00:01:20.913 --> 00:01:23.259
+As the owner, check the linked map list,
+
+00:01:23.259 --> 00:01:27.403
+the status board after a refresh,
+and the trusted admin list.
+
+00:01:27.403 --> 00:01:30.776
+Leave destructive controls
+alone during testing.
+
+00:01:31.380 --> 00:01:35.590
+Keep a private note of your channel
+names, who manages each panel,
+
+00:01:35.590 --> 00:01:38.848
+and when you tested it.
+Leave out credentials.
+
+00:01:38.848 --> 00:01:42.172
+Repeat this check after
+staff or map changes.
+
+00:01:42.780 --> 00:01:46.610
+If you're stuck, visit Arkoris.net/support.
+
+00:01:46.610 --> 00:01:48.609
+Include the command, what you expected,
+
+00:01:48.609 --> 00:01:52.180
+what happened, and the time
+with your time zone.
+
+00:01:52.780 --> 00:01:57.100
+Crop out player details, private
+messages, and all credentials.
+
+00:01:57.100 --> 00:02:02.288
+Say whether the problem affects one map,
+one channel, or the whole server.
+
+00:02:02.880 --> 00:02:07.633
+That's the full setup. Invite your first
+players, keep the guide handy,
+
+00:02:07.633 --> 00:02:11.799
+and come back to Review Configuration
+whenever the cluster changes.

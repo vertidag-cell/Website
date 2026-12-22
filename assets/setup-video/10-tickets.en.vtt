@@ -1,0 +1,205 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:04.282
+Let's build a player report.
+A member will choose a topic,
+
+00:00:04.282 --> 00:00:08.066
+answer two questions, and reach
+a private space with Support.
+
+00:00:08.880 --> 00:00:12.106
+Prepare a public text
+channel called open a ticket,
+
+00:00:12.106 --> 00:00:17.304
+a category called Tickets, and a private
+text channel called ticket logs.
+
+00:00:17.304 --> 00:00:19.050
+Create a Support role.
+
+00:00:19.646 --> 00:00:23.891
+From /setup choose Tickets
+and Staff, then Ticket System.
+
+00:00:23.891 --> 00:00:26.978
+Check for an existing
+panel before you build one.
+
+00:00:27.580 --> 00:00:30.660
+We'll use Create Panel
+to control every setting.
+
+00:00:30.660 --> 00:00:33.721
+Leave the option to see
+all tickets alone unless
+
+00:00:33.721 --> 00:00:37.528
+someone really needs
+access across every panel.
+
+00:00:38.113 --> 00:00:43.243
+For the internal name, type support
+followed by the number one, all lowercase.
+
+00:00:43.243 --> 00:00:45.868
+Use Player Support as the public title.
+
+00:00:46.480 --> 00:00:51.053
+Set the type to support. For the dropdown,
+enter What do you need help with?
+
+00:00:51.053 --> 00:00:53.281
+Add a short description and submit.
+
+00:00:53.880 --> 00:00:58.705
+On the panel screen, use Pick the panel
+channel. Choose open a ticket.
+
+00:00:58.705 --> 00:01:03.269
+This is where the menu will live,
+separate from the private conversations.
+
+00:01:03.880 --> 00:01:08.665
+Choose Options. Each option represents
+a reason for opening a ticket,
+
+00:01:08.665 --> 00:01:11.178
+and can have its own staff and questions.
+
+00:01:11.780 --> 00:01:15.940
+Click Add Option. For our first
+option, we'll use Player Report.
+
+00:01:16.546 --> 00:01:17.851
+Give it a description.
+
+00:01:17.851 --> 00:01:22.023
+Check the auto-close hours against
+your staff's response time.
+
+00:01:22.023 --> 00:01:25.011
+We'll enter twenty-four
+hours here, then submit.
+
+00:01:25.613 --> 00:01:29.535
+In the new option, choose
+the Tickets category as the parent.
+
+00:01:29.535 --> 00:01:33.005
+Confirm the bot can create
+and manage channels there.
+
+00:01:33.613 --> 00:01:36.321
+Under Staff roles, select Support.
+
+00:01:36.321 --> 00:01:40.770
+A team handling reports doesn't
+automatically need to see purchases
+
+00:01:40.770 --> 00:01:42.595
+or other private cases.
+
+00:01:43.180 --> 00:01:45.929
+Choose the private
+ticket logs text channel.
+
+00:01:45.929 --> 00:01:50.022
+Make sure Arkoris can send
+messages and attach files there.
+
+00:01:50.613 --> 00:01:55.452
+Read each switch. We want Enabled
+and Transcripts on for this example.
+
+00:01:55.452 --> 00:02:00.442
+Keep Payment off for reports. Only
+keep records your community needs.
+
+00:02:01.046 --> 00:02:05.683
+Choose Questions. We'll ask for just
+enough information to investigate.
+
+00:02:05.683 --> 00:02:10.705
+Never ask a player for a password,
+token, or payment card details.
+
+00:02:11.313 --> 00:02:15.165
+Click Add Question and start
+with a short answer for the map.
+
+00:02:15.746 --> 00:02:19.374
+Use Which map as the label,
+and The Island as the example.
+
+00:02:19.374 --> 00:02:24.463
+Set type to short, required to yes,
+leave choices blank, and submit.
+
+00:02:25.046 --> 00:02:26.768
+Click Add Question again.
+
+00:02:26.768 --> 00:02:30.361
+Ask what happened and when,
+including a time zone.
+
+00:02:30.361 --> 00:02:34.459
+Use paragraph for a longer
+answer and set required to yes.
+
+00:02:35.046 --> 00:02:37.125
+Check that both questions appear.
+
+00:02:37.125 --> 00:02:40.834
+Use Back to return through
+the option and its list to the panel.
+
+00:02:40.834 --> 00:02:42.871
+Check the option is enabled.
+
+00:02:43.480 --> 00:02:47.822
+On Player Support, check the channel
+and enabled status once more.
+
+00:02:47.822 --> 00:02:53.593
+Choose Repost or Refresh, then open
+the public channel to verify the post.
+
+00:02:54.180 --> 00:02:58.047
+Have the tester choose Player
+Report and submit a harmless sample.
+
+00:02:58.047 --> 00:03:02.412
+Use a fictional name and include
+the map, time, and time zone.
+
+00:03:03.013 --> 00:03:05.745
+The reporter and Support
+should see the case.
+
+00:03:05.745 --> 00:03:09.781
+An unrelated regular member
+should see only the public menu.
+
+00:03:09.781 --> 00:03:13.170
+Check any broad staff
+overrides if this fails.
+
+00:03:13.780 --> 00:03:16.556
+Reply as Support, then choose Close.
+
+00:03:16.556 --> 00:03:21.268
+Give a reason if prompted and confirm.
+Do this only in the test ticket.
+
+00:03:21.880 --> 00:03:25.550
+Look in the private log for the closed
+case and its transcript.
+
+00:03:25.550 --> 00:03:29.293
+If it's missing, check
+the option's transcript switch,
+
+00:03:29.293 --> 00:03:32.022
+log destination, and file permissions.

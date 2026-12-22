@@ -1,0 +1,104 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:03.127
+Discord controls who can open setup.
+
+00:00:03.127 --> 00:00:07.369
+Arkoris also has its own roles
+for tasks inside the bot.
+
+00:00:08.180 --> 00:00:12.311
+In bot setup, type /setup.
+Use the server owner account,
+
+00:00:12.311 --> 00:00:15.952
+or an account with
+Manage Server or Administrator.
+
+00:00:16.547 --> 00:00:20.775
+You'll see five categories and a separate
+Review Configuration button.
+
+00:00:20.775 --> 00:00:26.100
+If the private panel disappears while
+you follow along, run /setup again.
+
+00:00:26.680 --> 00:00:28.709
+Start with Tickets and Staff.
+
+00:00:28.709 --> 00:00:32.102
+This is where we'll decide
+who's allowed to change things.
+
+00:00:32.714 --> 00:00:35.169
+Select Staff Roles and Permissions.
+
+00:00:35.169 --> 00:00:39.422
+The selectors here refer to roles
+that already exist in your Discord.
+
+00:00:40.014 --> 00:00:44.717
+If the right role doesn't exist,
+create it under Server Settings, Roles.
+
+00:00:44.717 --> 00:00:49.509
+Give it a clear name, like Cluster Admin,
+and assign it to trusted people.
+
+00:00:50.114 --> 00:00:55.668
+Back in the panel, leave Owner roles empty
+unless you really need another owner.
+
+00:00:55.668 --> 00:00:59.840
+These roles can reveal
+the Nitrado token and reset data.
+
+00:01:00.447 --> 00:01:03.036
+Head Admin adds sensitive controls,
+
+00:01:03.036 --> 00:01:06.747
+including ARK Guard settings
+and server configuration.
+
+00:01:06.747 --> 00:01:10.171
+Routine ticket helpers
+don't need that access.
+
+00:01:10.780 --> 00:01:13.896
+In Admin roles, choose Cluster Admin.
+
+00:01:13.896 --> 00:01:16.985
+Include every role you
+want to keep at this level.
+
+00:01:16.985 --> 00:01:20.052
+A new selection replaces the previous list.
+
+00:01:20.647 --> 00:01:23.231
+Check the role shown
+in the refreshed panel.
+
+00:01:23.231 --> 00:01:26.105
+An Arkoris admin role
+by itself doesn't give
+
+00:01:26.105 --> 00:01:29.442
+someone Discord's Manage Server permission.
+
+00:01:30.047 --> 00:01:33.524
+For someone who only runs
+the Cluster Alpha leaderboard,
+
+00:01:33.524 --> 00:01:35.906
+use its separate manager selector.
+
+00:01:35.906 --> 00:01:39.070
+We'll assign ticket helpers
+in the ticket settings.
+
+00:01:39.680 --> 00:01:42.079
+Make a rule for every panel you build.
+
+00:01:42.079 --> 00:01:47.372
+If a member can give themselves a role,
+that role must never grant staff access.

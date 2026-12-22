@@ -1,0 +1,2002 @@
+WEBVTT
+
+00:00:00.520 --> 00:00:05.700
+Let's set up Arkoris for an ARK server,
+from the first invite to a working cluster.
+
+00:00:06.513 --> 00:00:11.269
+Our example is Northstar ARK.
+It runs The Island and Ragnarok.
+
+00:00:11.269 --> 00:00:15.015
+The server, players and counts
+you'll see are examples.
+
+00:00:15.613 --> 00:00:17.513
+A new member should get a welcome,
+
+00:00:17.513 --> 00:00:20.949
+pick their own alerts,
+and find out which map has room.
+
+00:00:21.547 --> 00:00:25.650
+A player report should reach Support
+without appearing in general chat.
+
+00:00:25.650 --> 00:00:28.434
+We'll test both sides before we finish.
+
+00:00:29.047 --> 00:00:31.318
+Start with the free Discord tools.
+
+00:00:31.318 --> 00:00:35.833
+Later chapters cover Premium,
+Nitrado, tickets and payments.
+
+00:00:35.833 --> 00:00:39.178
+Use the chapter markers
+to skip anything you don't run.
+
+00:00:40.553 --> 00:00:43.290
+Sign in to Discord as the server owner.
+
+00:00:43.290 --> 00:00:47.605
+Keep the desktop app
+and your browser open side by side.
+
+00:00:48.413 --> 00:00:52.790
+In your server, use the plus beside
+a category to create a text channel.
+
+00:00:52.790 --> 00:00:56.162
+We'll use welcome, get
+roles, and server status.
+
+00:00:56.747 --> 00:00:59.757
+Create a private staff
+channel called bot setup.
+
+00:00:59.757 --> 00:01:04.756
+Let only trusted staff in. We'll
+give Arkoris access after the invite.
+
+00:01:05.347 --> 00:01:10.067
+In your browser, go to Arkoris.net.
+Click Invite Arkoris.
+
+00:01:10.067 --> 00:01:12.784
+Invite Bot in the header is another way in.
+
+00:01:13.380 --> 00:01:17.660
+On Discord's authorization screen,
+check the signed-in account.
+
+00:01:17.660 --> 00:01:21.905
+Choose the option to add the app
+to a server if Discord asks.
+
+00:01:22.513 --> 00:01:26.726
+Select Northstar ARK in this example.
+If your server is missing,
+
+00:01:26.726 --> 00:01:31.353
+check that the account owns it or
+has Manage Server. Then continue.
+
+00:01:31.947 --> 00:01:35.382
+Read through the permissions
+and confirm the server again.
+
+00:01:35.382 --> 00:01:37.571
+When you're comfortable with the request,
+
+00:01:37.571 --> 00:01:40.780
+choose Authorize and complete
+any verification.
+
+00:01:41.380 --> 00:01:45.270
+Back in Discord, open the server
+menu and choose Server Settings,
+
+00:01:45.270 --> 00:01:48.520
+then Roles. Find the new Arkoris role.
+
+00:01:49.113 --> 00:01:52.273
+Drag Arkoris above
+the roles it will assign.
+
+00:01:52.273 --> 00:01:56.810
+Here it needs to sit above Survivor
+and Events. Save your changes.
+
+00:01:57.413 --> 00:02:00.482
+A bot can only manage roles below its own.
+
+00:02:00.482 --> 00:02:05.257
+Leave sensitive roles out of any
+automatic or self-service selection.
+
+00:02:05.847 --> 00:02:07.685
+Edit the bot setup channel.
+
+00:02:07.685 --> 00:02:11.220
+Under Permissions, add Arkoris
+and check View Channel,
+
+00:02:11.220 --> 00:02:15.227
+Send Messages, and Embed
+Links. Save any changes.
+
+00:02:15.813 --> 00:02:19.964
+Back in server roles, check
+Manage Roles for role assignment
+
+00:02:19.964 --> 00:02:22.750
+and Manage Channels for channel creation.
+
+00:02:22.750 --> 00:02:26.229
+Review those permissions
+before turning on automation.
+
+00:02:26.813 --> 00:02:29.297
+Go to bot setup and type /help.
+
+00:02:29.297 --> 00:02:33.883
+Select the Arkoris command from Discord's
+suggestions and press Enter.
+
+00:02:33.883 --> 00:02:35.460
+Look for its reply.
+
+00:02:36.047 --> 00:02:39.408
+If nothing appears, check
+the app is in this server,
+
+00:02:39.408 --> 00:02:42.700
+and that your role can use
+application commands here.
+
+00:02:42.700 --> 00:02:44.882
+Give commands a moment to sync.
+
+00:02:46.253 --> 00:02:48.860
+Discord controls who can open setup.
+
+00:02:48.860 --> 00:02:53.102
+Arkoris also has its own roles
+for tasks inside the bot.
+
+00:02:53.913 --> 00:02:58.044
+In bot setup, type /setup.
+Use the server owner account,
+
+00:02:58.044 --> 00:03:01.685
+or an account with
+Manage Server or Administrator.
+
+00:03:02.280 --> 00:03:06.508
+You'll see five categories and a separate
+Review Configuration button.
+
+00:03:06.508 --> 00:03:11.833
+If the private panel disappears while
+you follow along, run /setup again.
+
+00:03:12.413 --> 00:03:14.442
+Start with Tickets and Staff.
+
+00:03:14.442 --> 00:03:17.835
+This is where we'll decide
+who's allowed to change things.
+
+00:03:18.447 --> 00:03:20.902
+Select Staff Roles and Permissions.
+
+00:03:20.902 --> 00:03:25.155
+The selectors here refer to roles
+that already exist in your Discord.
+
+00:03:25.747 --> 00:03:30.450
+If the right role doesn't exist,
+create it under Server Settings, Roles.
+
+00:03:30.450 --> 00:03:35.242
+Give it a clear name, like Cluster Admin,
+and assign it to trusted people.
+
+00:03:35.847 --> 00:03:41.401
+Back in the panel, leave Owner roles empty
+unless you really need another owner.
+
+00:03:41.401 --> 00:03:45.573
+These roles can reveal
+the Nitrado token and reset data.
+
+00:03:46.180 --> 00:03:48.769
+Head Admin adds sensitive controls,
+
+00:03:48.769 --> 00:03:52.480
+including ARK Guard settings
+and server configuration.
+
+00:03:52.480 --> 00:03:55.904
+Routine ticket helpers
+don't need that access.
+
+00:03:56.513 --> 00:03:59.629
+In Admin roles, choose Cluster Admin.
+
+00:03:59.629 --> 00:04:02.718
+Include every role you
+want to keep at this level.
+
+00:04:02.718 --> 00:04:05.785
+A new selection replaces the previous list.
+
+00:04:06.380 --> 00:04:08.964
+Check the role shown
+in the refreshed panel.
+
+00:04:08.964 --> 00:04:11.838
+An Arkoris admin role
+by itself doesn't give
+
+00:04:11.838 --> 00:04:15.175
+someone Discord's Manage Server permission.
+
+00:04:15.780 --> 00:04:19.257
+For someone who only runs
+the Cluster Alpha leaderboard,
+
+00:04:19.257 --> 00:04:21.639
+use its separate manager selector.
+
+00:04:21.639 --> 00:04:24.803
+We'll assign ticket helpers
+in the ticket settings.
+
+00:04:25.413 --> 00:04:27.812
+Make a rule for every panel you build.
+
+00:04:27.812 --> 00:04:33.105
+If a member can give themselves a role,
+that role must never grant staff access.
+
+00:04:34.487 --> 00:04:37.530
+Let's give every new player
+a simple starting point,
+
+00:04:37.530 --> 00:04:40.451
+with one message and one basic role.
+
+00:04:41.247 --> 00:04:44.016
+Click Dashboard on Arkoris.net.
+
+00:04:44.016 --> 00:04:47.142
+Log in with Discord,
+review the access request,
+
+00:04:47.142 --> 00:04:51.179
+and authorize the connection
+on Discord's own page.
+
+00:04:51.780 --> 00:04:54.139
+Choose your server under Your servers.
+
+00:04:54.139 --> 00:04:56.833
+Check the name and Installed indicator.
+
+00:04:56.833 --> 00:04:59.799
+If you have a separate test
+server, take care here.
+
+00:05:00.380 --> 00:05:04.210
+The Overview shows the selected
+server and the bot's status.
+
+00:05:04.210 --> 00:05:06.970
+Open Setup Hub in the left sidebar.
+
+00:05:07.580 --> 00:05:10.896
+The hub lists modules
+and links to configuration.
+
+00:05:10.896 --> 00:05:14.044
+Marking a task done updates the checklist.
+
+00:05:14.044 --> 00:05:17.069
+You still need to save
+and test the actual setting.
+
+00:05:17.680 --> 00:05:22.117
+For this example, choose Welcome in
+the sidebar under Discord Server.
+
+00:05:22.117 --> 00:05:25.883
+You can also reach the welcome
+settings through /setup.
+
+00:05:26.480 --> 00:05:30.931
+Choose the welcome channel in
+the dropdown and turn on Welcome enabled.
+
+00:05:30.931 --> 00:05:33.550
+Make sure a new member
+can see that channel.
+
+00:05:34.147 --> 00:05:38.222
+Click the message text. Try
+this greeting. Welcome to the server,
+
+00:05:38.222 --> 00:05:41.978
+then point the player to the rules
+and the get roles channel.
+
+00:05:42.580 --> 00:05:47.039
+Put server and user inside
+curly braces, exactly as shown.
+
+00:05:47.039 --> 00:05:50.191
+Arkoris fills them in when someone joins.
+
+00:05:50.780 --> 00:05:52.864
+Choose whether to mention the new member.
+
+00:05:52.864 --> 00:05:55.647
+Check the preview and click Save changes.
+
+00:05:55.647 --> 00:05:58.322
+Reopen Welcome to verify it stuck.
+
+00:05:58.913 --> 00:06:01.159
+Next, open Auto Roles.
+
+00:06:01.159 --> 00:06:05.731
+Create a basic Survivor role in
+Discord first, if you haven't already.
+
+00:06:06.313 --> 00:06:08.879
+Use Add a role to choose Survivor.
+
+00:06:08.879 --> 00:06:12.007
+Check what it can see before
+granting it to everyone.
+
+00:06:12.007 --> 00:06:15.070
+Remove any unwanted roles from this list.
+
+00:06:15.680 --> 00:06:17.844
+Turn on Auto roles enabled.
+
+00:06:17.844 --> 00:06:22.958
+Leave Skip bot accounts on if this is
+just for players. Save changes.
+
+00:06:23.547 --> 00:06:26.028
+To test the greeting, return to Discord.
+
+00:06:26.028 --> 00:06:31.310
+Run /setup, choose Discord Server,
+then Welcome and Auto-Roles.
+
+00:06:31.913 --> 00:06:36.281
+Check the channel name first.
+Send Preview actually posts there.
+
+00:06:36.281 --> 00:06:39.083
+Avoid the Sync members
+button unless you intend
+
+00:06:39.083 --> 00:06:41.993
+to grant roles to existing members too.
+
+00:06:42.580 --> 00:06:44.865
+Ask a trusted tester to join.
+
+00:06:44.865 --> 00:06:47.922
+Confirm the greeting and check
+their role separately.
+
+00:06:47.922 --> 00:06:50.995
+A preview alone doesn't
+test role assignment.
+
+00:06:51.580 --> 00:06:55.553
+If the role is missing, check
+Manage Roles, the role order,
+
+00:06:55.553 --> 00:06:58.694
+and whether Survivor is
+a normal Discord role.
+
+00:06:58.694 --> 00:07:02.346
+Integration-managed roles
+can't be assigned this way.
+
+00:07:03.720 --> 00:07:06.487
+We'll give players a way to opt into event
+
+00:07:06.487 --> 00:07:09.499
+alerts without giving
+them any moderation tools.
+
+00:07:10.313 --> 00:07:14.652
+In Discord, create an ordinary
+Events role below Arkoris.
+
+00:07:14.652 --> 00:07:19.360
+Leave management permissions off.
+This is the role people will toggle.
+
+00:07:19.947 --> 00:07:23.966
+Back on the dashboard for the same
+server, select Role Menus.
+
+00:07:24.547 --> 00:07:27.969
+Click New Menu. The name
+describes the whole panel.
+
+00:07:27.969 --> 00:07:30.403
+Each choice gets its own label later.
+
+00:07:31.013 --> 00:07:35.853
+Name it Ping Roles. Add a description,
+like Pick the pings you want to get.
+
+00:07:36.447 --> 00:07:41.288
+Choose the dropdown type, select
+the get roles channel, and click Create.
+
+00:07:41.288 --> 00:07:44.801
+Open the menu editor if it
+doesn't open automatically.
+
+00:07:45.413 --> 00:07:49.150
+Scroll to Role options.
+Select the Events role.
+
+00:07:49.150 --> 00:07:52.989
+Type Events in the label field
+and add a short explanation,
+
+00:07:52.989 --> 00:07:54.866
+like Get pinged for events.
+
+00:07:55.447 --> 00:08:00.094
+Click Add option. Repeat for any
+other safe notification roles.
+
+00:08:00.094 --> 00:08:03.197
+The preview should show
+a separate choice for each one.
+
+00:08:03.780 --> 00:08:08.883
+If you've changed the name, description,
+or destination, click Save settings.
+
+00:08:08.883 --> 00:08:12.060
+Double-check that
+the destination is get roles.
+
+00:08:12.647 --> 00:08:16.196
+Return to the top, check
+the preview and post the menu.
+
+00:08:16.196 --> 00:08:19.111
+If it's already published,
+you'll see Re-post.
+
+00:08:19.111 --> 00:08:21.638
+Check for an existing panel first.
+
+00:08:22.247 --> 00:08:24.898
+As a regular member, select Events.
+
+00:08:24.898 --> 00:08:27.373
+Check the role appeared on your profile,
+
+00:08:27.373 --> 00:08:31.017
+then use the same choice again
+and make sure it's removed.
+
+00:08:31.613 --> 00:08:35.062
+For chat levels, open XP and Leaderboards.
+
+00:08:35.062 --> 00:08:38.093
+Turn on XP if you want to reward activity.
+
+00:08:38.680 --> 00:08:40.550
+Here's a starting example.
+
+00:08:40.550 --> 00:08:45.218
+Five to fifteen points per message,
+with a sixty second cooldown.
+
+00:08:45.218 --> 00:08:48.107
+Adjust those numbers
+to match your community.
+
+00:08:48.713 --> 00:08:53.746
+Choose a level-up channel, and add bot
+command channels to Ignored channels.
+
+00:08:53.746 --> 00:08:56.721
+That keeps command spam
+out of the competition.
+
+00:08:57.313 --> 00:09:02.253
+Save changes. Have a tester send
+a normal message in a counted channel,
+
+00:09:02.253 --> 00:09:05.131
+then run /rank to check their progress.
+
+00:09:06.487 --> 00:09:10.376
+Now for the first ARK test.
+Anyone can look up public
+
+00:09:10.376 --> 00:09:14.650
+population data without giving
+Arkoris a Nitrado token.
+
+00:09:15.447 --> 00:09:19.700
+In a channel where players can
+use commands, type /pop view.
+
+00:09:19.700 --> 00:09:24.019
+Choose the game first. Our
+example runs Survival Ascended.
+
+00:09:24.613 --> 00:09:27.361
+Choose a platform, even for Ascended.
+
+00:09:27.361 --> 00:09:30.031
+Ascended uses crossplay results.
+
+00:09:30.031 --> 00:09:34.157
+For Survival Evolved, the platform
+actually narrows your search.
+
+00:09:34.747 --> 00:09:39.407
+Enter Northstar in the optional
+cluster field, then send the command.
+
+00:09:39.407 --> 00:09:42.555
+Use a distinctive part
+of your own server name.
+
+00:09:43.147 --> 00:09:46.492
+Leaving the field empty can
+return a different cluster.
+
+00:09:46.492 --> 00:09:51.387
+If several results match, choose
+the correct one and compare the map names.
+
+00:09:51.980 --> 00:09:55.129
+Click Map Breakdown.
+On our example cluster,
+
+00:09:55.129 --> 00:09:59.265
+Ragnarok has thirty-eight players,
+and The Island has twenty-two.
+
+00:09:59.265 --> 00:10:01.656
+That's sixty across both maps.
+
+00:10:02.247 --> 00:10:05.919
+Check the update time
+and capacity as well as the count.
+
+00:10:05.919 --> 00:10:10.567
+If a reading looks old, refresh
+before you report a map as empty.
+
+00:10:11.147 --> 00:10:16.017
+For a trend, use /pop chart.
+Choose game, platform, and cluster.
+
+00:10:16.017 --> 00:10:19.479
+Set a time frame, like
+the past twenty-four hours.
+
+00:10:20.080 --> 00:10:24.991
+A new or untracked cluster might have
+too little history to draw a chart.
+
+00:10:24.991 --> 00:10:29.148
+Try a wider time frame or check
+again after more readings.
+
+00:10:29.747 --> 00:10:35.269
+If all you need is Discord onboarding and
+public counts, jump to the final checks.
+
+00:10:35.269 --> 00:10:38.543
+We'll connect private server
+data in the next chapters.
+
+00:10:39.920 --> 00:10:43.020
+Before we link any maps,
+let's check the subscription
+
+00:10:43.020 --> 00:10:46.956
+and make sure legitimate admins
+won't be flagged by surprise.
+
+00:10:47.747 --> 00:10:52.884
+Run /subscribe as the owner in
+the Discord server you intend to upgrade.
+
+00:10:52.884 --> 00:10:55.615
+Each server has its own subscription.
+
+00:10:56.213 --> 00:10:57.938
+Choose View status first.
+
+00:10:57.938 --> 00:11:01.361
+If you already have active
+Premium, you can skip checkout.
+
+00:11:01.947 --> 00:11:04.958
+If you're upgrading,
+compare Monthly and Annual.
+
+00:11:04.958 --> 00:11:09.168
+Check the price, duration,
+and server before you choose a plan.
+
+00:11:09.780 --> 00:11:13.911
+Complete checkout through PayPal
+only if you intend to buy.
+
+00:11:13.911 --> 00:11:17.111
+Return to the panel
+and refresh the payment status.
+
+00:11:17.111 --> 00:11:20.200
+Don't pay twice if
+confirmation takes a moment.
+
+00:11:20.813 --> 00:11:26.262
+Now run /ark. This opens a private
+command center for ARK admins.
+
+00:11:26.262 --> 00:11:30.918
+We'll set up protection before staff
+use any in-game admin commands.
+
+00:11:31.513 --> 00:11:34.380
+Open ARK Guard. Start
+with the people who are
+
+00:11:34.380 --> 00:11:38.139
+actually authorized to run
+admin commands on these maps.
+
+00:11:38.747 --> 00:11:42.617
+Choose Trusted Admins and read
+the current auto-ban setting.
+
+00:11:42.617 --> 00:11:44.685
+This one deserves a pause.
+
+00:11:45.280 --> 00:11:49.249
+Unauthorized admin auto-ban
+can be on by default.
+
+00:11:49.249 --> 00:11:51.960
+An unlisted admin using an in-game command
+
+00:11:51.960 --> 00:11:54.987
+could be banned across your linked maps.
+
+00:11:55.580 --> 00:12:00.098
+For our review-first setup, if the button
+says On, click once to turn it off.
+
+00:12:00.098 --> 00:12:02.480
+If it's already off, leave it alone.
+
+00:12:03.080 --> 00:12:07.209
+Confirm the panel now says Off.
+Check the names already listed.
+
+00:12:07.209 --> 00:12:10.287
+Choose Add Admin for each missing operator.
+
+00:12:10.880 --> 00:12:15.491
+Enter their verified gamertag
+exactly as it appears in game.
+
+00:12:15.491 --> 00:12:18.596
+A nickname in Discord can
+be completely different.
+
+00:12:19.180 --> 00:12:22.819
+Read the list back. Pick the role
+that should receive alerts,
+
+00:12:22.819 --> 00:12:25.234
+or leave it clear for the server owner.
+
+00:12:25.234 --> 00:12:27.821
+Keep this list current as staff change.
+
+00:12:28.413 --> 00:12:31.523
+Back on ARK Guard, open Cheater Detection.
+
+00:12:31.523 --> 00:12:35.198
+There is a separate setting
+here for low gamerscore bans.
+
+00:12:35.780 --> 00:12:37.256
+Check its current state.
+
+00:12:37.256 --> 00:12:40.870
+We're leaving automatic enforcement
+off for this walkthrough.
+
+00:12:41.480 --> 00:12:45.864
+When a player is flagged, compare
+the supporting details with game logs,
+
+00:12:45.864 --> 00:12:48.578
+timing, and identity before acting.
+
+00:12:48.578 --> 00:12:51.527
+A signal alone doesn't establish cheating.
+
+00:12:52.887 --> 00:12:55.809
+Now we'll connect the account
+that owns our maps.
+
+00:12:55.809 --> 00:13:00.536
+Pause any screen share or recording
+before you open a real token.
+
+00:13:01.347 --> 00:13:04.638
+Sign in at server dot Nitrado dot net.
+
+00:13:04.638 --> 00:13:09.356
+Under My Services, confirm that
+you can see both game servers.
+
+00:13:09.356 --> 00:13:11.994
+Note which names belong to this cluster.
+
+00:13:12.580 --> 00:13:18.064
+Open the account menu, find the Developer
+Portal, and look for Long Life Tokens.
+
+00:13:18.064 --> 00:13:21.532
+The exact location can vary
+with the account layout.
+
+00:13:22.113 --> 00:13:27.287
+Give the token a recognizable
+description, like Northstar Arkoris.
+
+00:13:27.287 --> 00:13:30.931
+Choose the service access needed
+to read your game servers.
+
+00:13:30.931 --> 00:13:33.488
+Leave unrelated permissions off.
+
+00:13:34.080 --> 00:13:38.696
+Generate the token and copy it
+privately. Treat it like a password.
+
+00:13:38.696 --> 00:13:42.740
+Never paste it into chat,
+a support ticket, or a screenshot.
+
+00:13:43.347 --> 00:13:45.926
+Go back to Discord as the server owner.
+
+00:13:45.926 --> 00:13:49.050
+Run /setup and choose ARK Integration.
+
+00:13:49.647 --> 00:13:53.391
+Select Nitrado and Maps.
+You'll see two account slots.
+
+00:13:53.391 --> 00:13:55.254
+We're only using the first.
+
+00:13:55.847 --> 00:13:59.953
+Choose Enter Token One.
+If you see Premium required,
+
+00:13:59.953 --> 00:14:04.617
+check the subscription for this exact
+Discord server before going any further.
+
+00:14:05.213 --> 00:14:10.368
+Paste the token only into the Nitrado
+API Token field in the private form.
+
+00:14:10.368 --> 00:14:14.286
+Our example hides the value.
+Your screen may show it.
+
+00:14:14.880 --> 00:14:18.893
+Submit once. Arkoris checks
+the token before saving it.
+
+00:14:18.893 --> 00:14:21.356
+Wait for the setup panel to come back.
+
+00:14:21.947 --> 00:14:25.248
+Look for a connected first
+account and a masked token.
+
+00:14:25.248 --> 00:14:30.180
+Avoid View Token during a screen
+share. It can reveal the full value.
+
+00:14:30.780 --> 00:14:35.213
+Click Refresh Services if a map
+is missing or you just rented it.
+
+00:14:35.213 --> 00:14:40.268
+A second account uses Add Token Two,
+only if you actually have one.
+
+00:14:40.880 --> 00:14:45.756
+Choose Select Maps. Having an account
+connected is only the first step.
+
+00:14:45.756 --> 00:14:49.762
+You still need to choose which
+services this Discord should manage.
+
+00:14:50.347 --> 00:14:55.586
+Match both the map and service name.
+Select The Island and Ragnarok.
+
+00:14:55.586 --> 00:14:58.789
+We're leaving out a staging
+server on the same account.
+
+00:14:59.380 --> 00:15:03.414
+Check every selection, including
+any older maps you want to keep.
+
+00:15:03.414 --> 00:15:06.815
+Press Save Selection once,
+and let the bot finish.
+
+00:15:07.413 --> 00:15:11.499
+Look for Linked Maps Saved.
+Confirm there are exactly two entries
+
+00:15:11.499 --> 00:15:14.945
+and compare their service
+numbers against the host.
+
+00:15:14.945 --> 00:15:18.153
+Player tracking fills in
+as people come online.
+
+00:15:18.747 --> 00:15:23.845
+Return to the setup panel and choose
+View Linked Maps to audit the saved list.
+
+00:15:23.845 --> 00:15:27.806
+Removing a token also
+disconnects that account's maps.
+
+00:15:28.413 --> 00:15:34.142
+If validation fails, check whether the
+token was revoked or copied incompletely.
+
+00:15:34.142 --> 00:15:37.446
+If validation succeeds
+but the list is wrong,
+
+00:15:37.446 --> 00:15:40.287
+check account ownership and service access.
+
+00:15:40.880 --> 00:15:44.841
+If you accidentally share
+a token, revoke it at Nitrado,
+
+00:15:44.841 --> 00:15:48.811
+create a replacement, and update
+that account in Arkoris.
+
+00:15:48.811 --> 00:15:51.225
+Recheck the linked maps afterwards.
+
+00:15:52.587 --> 00:15:54.978
+Let's check the linked servers privately,
+
+00:15:54.978 --> 00:15:58.226
+then publish a status board
+where players can find it.
+
+00:15:59.047 --> 00:16:04.079
+Run /ark and choose Population.
+This view checks your linked maps.
+
+00:16:04.079 --> 00:16:07.192
+It can differ from a public
+search with a similar name.
+
+00:16:07.780 --> 00:16:10.083
+Compare each row with Nitrado.
+
+00:16:10.083 --> 00:16:13.530
+Look for the two expected
+servers, the online count,
+
+00:16:13.530 --> 00:16:17.089
+and any offline status.
+Use Refresh if needed.
+
+00:16:17.680 --> 00:16:21.486
+To test tracking, ask
+a volunteer to join a linked map.
+
+00:16:21.486 --> 00:16:24.311
+From the command center,
+open Player Lookup.
+
+00:16:24.913 --> 00:16:29.074
+Choose Online Players, or use
+By Map to narrow the list.
+
+00:16:29.074 --> 00:16:31.738
+Allow time for the connection to register.
+
+00:16:32.347 --> 00:16:36.955
+Use Search Player with the volunteer's
+name. Search Tribe is separate.
+
+00:16:36.955 --> 00:16:42.053
+If the result is empty, confirm the player
+joined a linked map after setup.
+
+00:16:42.647 --> 00:16:44.324
+Here's the important part.
+
+00:16:44.324 --> 00:16:49.104
+Switch to the actual server status
+channel before opening the panel again.
+
+00:16:49.104 --> 00:16:51.626
+The board posts in the channel you're in.
+
+00:16:52.213 --> 00:16:56.797
+Make sure players can read this channel
+and Arkoris can send messages
+
+00:16:56.797 --> 00:17:01.000
+and embed links. You can keep
+regular members from posting here.
+
+00:17:01.580 --> 00:17:05.531
+In this channel run /ark,
+then choose Live Boards.
+
+00:17:05.531 --> 00:17:08.001
+Only the management panel is private.
+
+00:17:08.613 --> 00:17:10.833
+Click Post status board once.
+
+00:17:10.833 --> 00:17:14.944
+The board itself is visible
+to anyone who can read this channel.
+
+00:17:15.547 --> 00:17:19.396
+Check the server names, slot
+counts, and number online.
+
+00:17:19.396 --> 00:17:22.046
+After a player joins or leaves,
+
+00:17:22.046 --> 00:17:25.862
+wait for the refresh interval
+and watch the same message update.
+
+00:17:26.447 --> 00:17:28.792
+The panel shows the refresh interval.
+
+00:17:28.792 --> 00:17:33.103
+You can also publish an online
+player list or a leaderboard.
+
+00:17:33.103 --> 00:17:35.802
+Decide who should see player names first.
+
+00:17:36.413 --> 00:17:39.246
+To move the board,
+stop status updates here.
+
+00:17:39.246 --> 00:17:44.475
+The old message stays behind.
+Remove or label that stale message,
+
+00:17:44.475 --> 00:17:47.067
+then post a new board in the right channel.
+
+00:17:48.420 --> 00:17:50.378
+Before we create log channels,
+
+00:17:50.378 --> 00:17:54.978
+let's check that the maps are actually
+producing data Arkoris can read.
+
+00:17:55.780 --> 00:17:59.494
+Run /setup and choose Review Configuration.
+
+00:17:59.494 --> 00:18:03.334
+Look for a Game logs line
+for each of the two linked maps.
+
+00:18:03.947 --> 00:18:08.327
+Here the Island log is readable.
+Ragnarok shows a warning.
+
+00:18:08.327 --> 00:18:13.404
+A working token doesn't tell you whether
+the game is writing chat or kill events.
+
+00:18:14.013 --> 00:18:16.671
+If a log opens but there are no events,
+
+00:18:16.671 --> 00:18:20.202
+check the game log setting
+for that map in Nitrado.
+
+00:18:20.202 --> 00:18:23.419
+Plan any required restart
+with your players.
+
+00:18:24.013 --> 00:18:29.190
+If Arkoris can't read the server at all,
+check which account owns that service.
+
+00:18:29.190 --> 00:18:32.621
+If it's still waiting
+for a first check, give it time.
+
+00:18:33.213 --> 00:18:36.069
+Open /ark and choose Live Logs.
+
+00:18:36.069 --> 00:18:40.685
+Have your tester send a harmless line
+of in-game chat on the map you're checking.
+
+00:18:41.280 --> 00:18:44.956
+Filter by that map.
+Select Chat, then Refresh.
+
+00:18:44.956 --> 00:18:46.998
+Compare the message and time.
+
+00:18:46.998 --> 00:18:51.919
+The other filters cover joins, kills,
+tribe activity and admin commands.
+
+00:18:52.513 --> 00:18:56.448
+Now go back to /setup
+and choose Logs and Monitoring.
+
+00:18:56.448 --> 00:19:00.212
+Decide which staff should have
+access before creating anything.
+
+00:19:00.813 --> 00:19:03.694
+Treat Generate Logs as a live action.
+
+00:19:03.694 --> 00:19:06.974
+It can create categories
+and channels straight away.
+
+00:19:06.974 --> 00:19:10.977
+Check existing log channels
+and their privacy settings first.
+
+00:19:11.580 --> 00:19:15.747
+Check Manage Channels, the ability
+to create and post in forums,
+
+00:19:15.747 --> 00:19:17.742
+and the staff roles from earlier.
+
+00:19:17.742 --> 00:19:21.820
+If you already have working
+destinations, review them first.
+
+00:19:22.413 --> 00:19:27.339
+On this example server we're ready,
+so we choose Generate Logs once.
+
+00:19:27.339 --> 00:19:31.687
+Read the result for created or
+reused channels and any warnings.
+
+00:19:32.280 --> 00:19:35.303
+Find the log categories at
+the bottom of the server.
+
+00:19:35.303 --> 00:19:37.424
+Check a regular player's view.
+
+00:19:37.424 --> 00:19:41.796
+Staff activity, ticket records
+and admin logs should be private.
+
+00:19:42.380 --> 00:19:47.041
+Return to Logs and Monitoring
+and open Forum Log Categories.
+
+00:19:47.041 --> 00:19:52.272
+Check which destinations exist before
+generating any additional forums.
+
+00:19:52.880 --> 00:19:57.118
+Use the forum selector to keep
+the categories you want, like Chat,
+
+00:19:57.118 --> 00:20:01.908
+Kills, and Admin. Check the refreshed
+list and the posts for each map.
+
+00:20:02.513 --> 00:20:05.371
+If you want in-game chat copied to Discord,
+
+00:20:05.371 --> 00:20:09.471
+go to /setup, ARK Integration,
+Live Game Chat.
+
+00:20:09.471 --> 00:20:12.231
+Tell players where
+their messages will appear.
+
+00:20:12.813 --> 00:20:17.472
+Pick a text channel. We're starting
+with a private game chat test channel
+
+00:20:17.472 --> 00:20:21.109
+so we can verify the relay
+before widening access.
+
+00:20:21.713 --> 00:20:24.800
+Send a new line in game
+after choosing the channel.
+
+00:20:24.800 --> 00:20:30.016
+Look for that line and its map name in
+Discord. Old chat won't be replayed.
+
+00:20:30.613 --> 00:20:35.989
+If the relay is quiet, check Live Logs
+first, then the destination permissions.
+
+00:20:35.989 --> 00:20:39.015
+To turn the relay off,
+clear the channel selection.
+
+00:20:40.387 --> 00:20:44.149
+Let's build a player report.
+A member will choose a topic,
+
+00:20:44.149 --> 00:20:47.933
+answer two questions, and reach
+a private space with Support.
+
+00:20:48.747 --> 00:20:51.973
+Prepare a public text
+channel called open a ticket,
+
+00:20:51.973 --> 00:20:57.171
+a category called Tickets, and a private
+text channel called ticket logs.
+
+00:20:57.171 --> 00:20:58.917
+Create a Support role.
+
+00:20:59.513 --> 00:21:03.758
+From /setup choose Tickets
+and Staff, then Ticket System.
+
+00:21:03.758 --> 00:21:06.845
+Check for an existing
+panel before you build one.
+
+00:21:07.447 --> 00:21:10.527
+We'll use Create Panel
+to control every setting.
+
+00:21:10.527 --> 00:21:13.588
+Leave the option to see
+all tickets alone unless
+
+00:21:13.588 --> 00:21:17.395
+someone really needs
+access across every panel.
+
+00:21:17.980 --> 00:21:23.110
+For the internal name, type support
+followed by the number one, all lowercase.
+
+00:21:23.110 --> 00:21:25.735
+Use Player Support as the public title.
+
+00:21:26.347 --> 00:21:30.920
+Set the type to support. For the dropdown,
+enter What do you need help with?
+
+00:21:30.920 --> 00:21:33.148
+Add a short description and submit.
+
+00:21:33.747 --> 00:21:38.572
+On the panel screen, use Pick the panel
+channel. Choose open a ticket.
+
+00:21:38.572 --> 00:21:43.136
+This is where the menu will live,
+separate from the private conversations.
+
+00:21:43.747 --> 00:21:48.532
+Choose Options. Each option represents
+a reason for opening a ticket,
+
+00:21:48.532 --> 00:21:51.045
+and can have its own staff and questions.
+
+00:21:51.647 --> 00:21:55.807
+Click Add Option. For our first
+option, we'll use Player Report.
+
+00:21:56.413 --> 00:21:57.718
+Give it a description.
+
+00:21:57.718 --> 00:22:01.890
+Check the auto-close hours against
+your staff's response time.
+
+00:22:01.890 --> 00:22:04.878
+We'll enter twenty-four
+hours here, then submit.
+
+00:22:05.480 --> 00:22:09.402
+In the new option, choose
+the Tickets category as the parent.
+
+00:22:09.402 --> 00:22:12.872
+Confirm the bot can create
+and manage channels there.
+
+00:22:13.480 --> 00:22:16.188
+Under Staff roles, select Support.
+
+00:22:16.188 --> 00:22:20.637
+A team handling reports doesn't
+automatically need to see purchases
+
+00:22:20.637 --> 00:22:22.462
+or other private cases.
+
+00:22:23.047 --> 00:22:25.796
+Choose the private
+ticket logs text channel.
+
+00:22:25.796 --> 00:22:29.889
+Make sure Arkoris can send
+messages and attach files there.
+
+00:22:30.480 --> 00:22:35.319
+Read each switch. We want Enabled
+and Transcripts on for this example.
+
+00:22:35.319 --> 00:22:40.309
+Keep Payment off for reports. Only
+keep records your community needs.
+
+00:22:40.913 --> 00:22:45.550
+Choose Questions. We'll ask for just
+enough information to investigate.
+
+00:22:45.550 --> 00:22:50.572
+Never ask a player for a password,
+token, or payment card details.
+
+00:22:51.180 --> 00:22:55.032
+Click Add Question and start
+with a short answer for the map.
+
+00:22:55.613 --> 00:22:59.241
+Use Which map as the label,
+and The Island as the example.
+
+00:22:59.241 --> 00:23:04.330
+Set type to short, required to yes,
+leave choices blank, and submit.
+
+00:23:04.913 --> 00:23:06.635
+Click Add Question again.
+
+00:23:06.635 --> 00:23:10.228
+Ask what happened and when,
+including a time zone.
+
+00:23:10.228 --> 00:23:14.326
+Use paragraph for a longer
+answer and set required to yes.
+
+00:23:14.913 --> 00:23:16.992
+Check that both questions appear.
+
+00:23:16.992 --> 00:23:20.701
+Use Back to return through
+the option and its list to the panel.
+
+00:23:20.701 --> 00:23:22.738
+Check the option is enabled.
+
+00:23:23.347 --> 00:23:27.689
+On Player Support, check the channel
+and enabled status once more.
+
+00:23:27.689 --> 00:23:33.460
+Choose Repost or Refresh, then open
+the public channel to verify the post.
+
+00:23:34.047 --> 00:23:37.914
+Have the tester choose Player
+Report and submit a harmless sample.
+
+00:23:37.914 --> 00:23:42.279
+Use a fictional name and include
+the map, time, and time zone.
+
+00:23:42.880 --> 00:23:45.612
+The reporter and Support
+should see the case.
+
+00:23:45.612 --> 00:23:49.648
+An unrelated regular member
+should see only the public menu.
+
+00:23:49.648 --> 00:23:53.037
+Check any broad staff
+overrides if this fails.
+
+00:23:53.647 --> 00:23:56.423
+Reply as Support, then choose Close.
+
+00:23:56.423 --> 00:24:01.135
+Give a reason if prompted and confirm.
+Do this only in the test ticket.
+
+00:24:01.747 --> 00:24:05.417
+Look in the private log for the closed
+case and its transcript.
+
+00:24:05.417 --> 00:24:09.160
+If it's missing, check
+the option's transcript switch,
+
+00:24:09.160 --> 00:24:11.889
+log destination, and file permissions.
+
+00:24:13.253 --> 00:24:16.978
+We've covered the core setup.
+Here are three extra workflows
+
+00:24:16.978 --> 00:24:20.094
+for communities with active
+players and a staff team.
+
+00:24:20.913 --> 00:24:26.758
+For player feedback, open /setup,
+Discord Server, Suggestions and Polls.
+
+00:24:26.758 --> 00:24:29.622
+We'll give suggestions a dedicated home.
+
+00:24:30.213 --> 00:24:33.525
+Select a readable text
+channel called suggestions.
+
+00:24:33.525 --> 00:24:38.499
+Arkoris can post instructions there,
+so check that the channel is ready.
+
+00:24:39.080 --> 00:24:42.719
+Run /suggest and send a harmless idea.
+
+00:24:42.719 --> 00:24:44.640
+Check that the post lands in suggestions
+
+00:24:44.640 --> 00:24:48.207
+and is visible to the people
+you want to hear from.
+
+00:24:48.813 --> 00:24:50.475
+For a competitive season,
+
+00:24:50.475 --> 00:24:54.477
+open /setup in the channel
+where the leaderboard should go.
+
+00:24:54.477 --> 00:24:57.910
+Choose ARK Integration, then Cluster Alpha.
+
+00:24:58.513 --> 00:25:03.624
+In Settings, check the board title, update
+interval, and how many tribes appear.
+
+00:25:03.624 --> 00:25:06.732
+Save the settings before
+adding your first tribe.
+
+00:25:07.313 --> 00:25:12.251
+We're calling this Northstar Season One,
+with a five minute update interval.
+
+00:25:12.251 --> 00:25:16.559
+Use a name players can distinguish
+from last season's standings.
+
+00:25:17.147 --> 00:25:19.863
+Use Create Tribe for an approved entry.
+
+00:25:19.863 --> 00:25:24.297
+Gather a team name, map, and an area
+the team is happy to share.
+
+00:25:24.880 --> 00:25:29.669
+Fill in the name, map, and area.
+Avoid private base coordinates.
+
+00:25:29.669 --> 00:25:34.137
+Use zero starting points unless
+your published rules say otherwise.
+
+00:25:34.747 --> 00:25:36.255
+Check the current channel.
+
+00:25:36.255 --> 00:25:39.894
+Choose Post Leaderboard,
+then verify the public entry.
+
+00:25:39.894 --> 00:25:44.305
+For scoring, use Add Points,
+pick a tribe, and record a reason.
+
+00:25:44.913 --> 00:25:48.413
+If your team tracks
+compensation, open /setup,
+
+00:25:48.413 --> 00:25:51.312
+Tickets and Staff, then Staff Pay.
+
+00:25:51.312 --> 00:25:54.758
+Agree on the rates and currency
+with your team first.
+
+00:25:55.347 --> 00:25:58.648
+Choose a restricted earnings
+forum or text channel.
+
+00:25:58.648 --> 00:26:00.777
+Select your team's currency.
+
+00:26:00.777 --> 00:26:04.046
+Confirm regular members
+can't see these records.
+
+00:26:04.647 --> 00:26:08.025
+Use Add or edit tiers
+and pick one staff role.
+
+00:26:08.025 --> 00:26:12.260
+Start with Support. That opens
+the tier for the selected role.
+
+00:26:12.847 --> 00:26:16.627
+Choose Edit fields. Check
+the priority, basic, medium,
+
+00:26:16.627 --> 00:26:20.414
+and advanced ticket rates,
+plus any auction percentage.
+
+00:26:20.414 --> 00:26:22.742
+Use your own agreed values.
+
+00:26:23.347 --> 00:26:27.785
+Submit and review the tier.
+Event rates have separate settings.
+
+00:26:27.785 --> 00:26:31.340
+Check the first legitimate work
+log against the agreed rate
+
+00:26:31.340 --> 00:26:33.312
+before relying on the totals.
+
+00:26:34.687 --> 00:26:39.735
+Paying for Arkoris and collecting money
+from players are separate processes.
+
+00:26:39.735 --> 00:26:42.692
+Skip this chapter if
+you don't sell anything.
+
+00:26:43.513 --> 00:26:45.669
+Use a separate test environment.
+
+00:26:45.669 --> 00:26:49.250
+Don't replace working
+live credentials to follow along.
+
+00:26:49.250 --> 00:26:53.132
+Stop sharing your screen,
+and choose one provider to begin.
+
+00:26:53.713 --> 00:26:57.483
+For PayPal, open the correct
+server on the web dashboard.
+
+00:26:57.483 --> 00:27:02.945
+In the sidebar choose Payments, then
+scroll to PayPal API and Webhooks.
+
+00:27:03.547 --> 00:27:07.365
+Copy the Webhook URL
+shown on your own page.
+
+00:27:07.365 --> 00:27:12.323
+A webhook is how the payment provider
+tells Arkoris what happened to a checkout.
+
+00:27:12.913 --> 00:27:18.104
+Open PayPal Developer. Under Apps
+and Credentials, switch to Sandbox.
+
+00:27:18.104 --> 00:27:20.713
+Create or choose the app for this test.
+
+00:27:21.313 --> 00:27:24.945
+Add a webhook to that app.
+Paste your Arkoris address,
+
+00:27:24.945 --> 00:27:28.987
+choose the payment capture completed
+event shown here, and save.
+
+00:27:28.987 --> 00:27:31.225
+Copy the new webhook ID.
+
+00:27:31.813 --> 00:27:36.186
+Back in Arkoris, choose Sandbox
+and the Orders API flow.
+
+00:27:36.186 --> 00:27:38.946
+Check the brand name that buyers will see.
+
+00:27:39.547 --> 00:27:43.402
+Use the client ID and secret
+from the same sandbox app,
+
+00:27:43.402 --> 00:27:46.058
+plus the webhook ID you just copied.
+
+00:27:46.058 --> 00:27:48.729
+Keep these out of chat and screenshots.
+
+00:27:49.313 --> 00:27:54.484
+Click Save credentials, then Test
+connection. Check the account and mode.
+
+00:27:54.484 --> 00:27:58.570
+A connection test alone doesn't
+prove that a paid order will update.
+
+00:27:59.180 --> 00:28:04.150
+For a full PayPal test, run /setup,
+choose Payments and Branding,
+
+00:28:04.150 --> 00:28:07.950
+then Payment Providers.
+Verify it still says sandbox.
+
+00:28:08.547 --> 00:28:11.747
+Use the sandbox test
+order only in that mode.
+
+00:28:11.747 --> 00:28:15.156
+Complete checkout with
+a separate sandbox buyer.
+
+00:28:15.156 --> 00:28:18.410
+Look for an automatic
+paid update in Discord.
+
+00:28:19.013 --> 00:28:22.390
+If you prefer Stripe,
+start in a Stripe sandbox.
+
+00:28:22.390 --> 00:28:26.315
+On the same Discord panel,
+copy your Stripe webhook address.
+
+00:28:26.315 --> 00:28:28.440
+The PayPal address is different.
+
+00:28:29.047 --> 00:28:30.572
+In Stripe Workbench,
+
+00:28:30.572 --> 00:28:34.643
+open Webhooks and create an event
+destination for your account.
+
+00:28:34.643 --> 00:28:38.172
+Choose the checkout session
+completed event shown here.
+
+00:28:38.780 --> 00:28:43.674
+Select a webhook endpoint, paste
+the Stripe address from Arkoris and save.
+
+00:28:43.674 --> 00:28:46.932
+Find the signing secret
+for that exact endpoint.
+
+00:28:47.513 --> 00:28:51.553
+Return to Payment Providers.
+Select Set Stripe Keys.
+
+00:28:51.553 --> 00:28:54.954
+Make sure you're using the private
+form opened by the bot.
+
+00:28:55.547 --> 00:28:59.922
+Enter your sandbox secret key
+and its matching webhook signing secret.
+
+00:28:59.922 --> 00:29:04.271
+Submit, then use Test Stripe
+and check the account and mode.
+
+00:29:04.880 --> 00:29:09.895
+If both providers are configured, check
+which one handles new payment links.
+
+00:29:09.895 --> 00:29:14.862
+Review the currency and keep your payment
+log restricted to authorized staff.
+
+00:29:15.447 --> 00:29:17.028
+Run a test checkout.
+
+00:29:17.028 --> 00:29:20.845
+Match the provider's completed
+event to the correct order.
+
+00:29:20.845 --> 00:29:25.785
+Confirm that Discord updates automatically
+before you consider the test complete.
+
+00:29:26.380 --> 00:29:29.625
+If the order stays pending,
+check event delivery,
+
+00:29:29.625 --> 00:29:34.029
+the exact endpoint, and the mode.
+Verify the provider's record
+
+00:29:34.029 --> 00:29:37.978
+before delivering anything or
+requesting another payment.
+
+00:29:38.580 --> 00:29:42.215
+For a real launch, configure
+the separate live credentials
+
+00:29:42.215 --> 00:29:46.058
+and live webhook together.
+Verify the receiving account.
+
+00:29:46.058 --> 00:29:49.078
+Never mix test keys with a live endpoint.
+
+00:29:50.453 --> 00:29:54.426
+Let's build one example product
+without charging real money.
+
+00:29:54.426 --> 00:29:58.299
+We'll use server credits, then
+finish the look of the server.
+
+00:29:59.113 --> 00:30:01.970
+From your server dashboard
+choose Store Manager.
+
+00:30:01.970 --> 00:30:06.726
+This opens a separate workspace
+for products, orders, and store settings.
+
+00:30:07.313 --> 00:30:09.930
+Check the server name and open Settings.
+
+00:30:09.930 --> 00:30:13.022
+We'll leave Store open
+switched off while we set up.
+
+00:30:13.613 --> 00:30:17.992
+For this example, switch Accept
+money off and Accept credits on.
+
+00:30:17.992 --> 00:30:22.860
+Only use credits if your community already
+has a way for players to earn them.
+
+00:30:23.447 --> 00:30:27.227
+Give the store a recognizable
+title, set its currency,
+
+00:30:27.227 --> 00:30:31.336
+and describe what you offer.
+Check the custom link for spelling.
+
+00:30:31.947 --> 00:30:36.748
+Store Test mode allows free checkout.
+Keep it off on a public shop.
+
+00:30:36.748 --> 00:30:41.760
+If you use it, use a separate test
+environment with harmless test products.
+
+00:30:42.347 --> 00:30:46.844
+Save settings. Reopen them
+to confirm the shop is still closed
+
+00:30:46.844 --> 00:30:49.549
+and the intended payment
+options were saved.
+
+00:30:50.147 --> 00:30:52.452
+Choose Products, then Add product.
+
+00:30:52.452 --> 00:30:57.631
+If you want categories, create those
+under Categories first. We'll use Kits.
+
+00:30:58.213 --> 00:31:02.697
+Name the product Starter Kit.
+List exactly what a player receives,
+
+00:31:02.697 --> 00:31:06.892
+where to redeem it, and how long
+staff delivery usually takes.
+
+00:31:07.480 --> 00:31:11.929
+We'll put five hundred in Price,
+credits, and leave the money field blank.
+
+00:31:11.929 --> 00:31:15.880
+Check the two boxes carefully.
+They use different units.
+
+00:31:16.480 --> 00:31:21.121
+Under How it's delivered, select
+Code in ticket for a staff handoff.
+
+00:31:21.121 --> 00:31:25.365
+A Discord role is the other
+option for a role-based purchase.
+
+00:31:25.947 --> 00:31:28.695
+Set stock and a per-user limit if needed.
+
+00:31:28.695 --> 00:31:31.518
+Review Visible in store before saving.
+
+00:31:31.518 --> 00:31:34.927
+Keep the storefront closed
+until the test is complete.
+
+00:31:35.513 --> 00:31:40.160
+Click Add product. Reopen it
+from Products and confirm the price,
+
+00:31:40.160 --> 00:31:42.088
+delivery type, and stock.
+
+00:31:42.088 --> 00:31:45.358
+Make sure Support knows
+how to handle a redemption.
+
+00:31:45.947 --> 00:31:49.058
+Here's a separate example
+of a store with orders.
+
+00:31:49.058 --> 00:31:52.377
+Open Orders and filter for Needs delivery.
+
+00:31:52.377 --> 00:31:55.603
+Match the order and redemption
+to the right customer.
+
+00:31:56.213 --> 00:31:59.379
+A payment and a handoff
+are two different steps.
+
+00:31:59.379 --> 00:32:03.610
+Verify the items were handed over
+before marking delivery complete.
+
+00:32:03.610 --> 00:32:06.303
+Check that the order status changes.
+
+00:32:06.913 --> 00:32:11.583
+When you're ready, double-check Test
+mode is off. Turn Store open on,
+
+00:32:11.583 --> 00:32:15.630
+save, and inspect the public link
+as a player before sharing it.
+
+00:32:16.213 --> 00:32:19.728
+Back on the main server
+dashboard, open Branding.
+
+00:32:19.728 --> 00:32:23.652
+This changes how Arkoris
+messages look in your community.
+
+00:32:24.247 --> 00:32:27.219
+Choose a primary color with good contrast.
+
+00:32:27.219 --> 00:32:31.466
+Add a short footer so players can
+tell which cluster sent the message.
+
+00:32:32.047 --> 00:32:37.812
+Check the live preview, save changes,
+then open a fresh bot response in Discord.
+
+00:32:37.812 --> 00:32:41.440
+Check that your footer and accent
+are readable on mobile.
+
+00:32:42.820 --> 00:32:45.678
+Let's do one last pass.
+You'll know what works,
+
+00:32:45.678 --> 00:32:49.233
+what's optional, and what
+to include if you need support.
+
+00:32:50.047 --> 00:32:53.920
+Open /setup again and click
+Review Configuration.
+
+00:32:53.920 --> 00:32:56.150
+Read each line in the result.
+
+00:32:56.150 --> 00:32:59.805
+Check both the message and any
+suggested route under it.
+
+00:33:00.413 --> 00:33:04.671
+A red cross needs attention.
+A yellow warning needs review.
+
+00:33:04.671 --> 00:33:06.950
+Green is a successful check.
+
+00:33:06.950 --> 00:33:11.232
+Gray marks an optional item,
+like payments on a free community.
+
+00:33:11.813 --> 00:33:15.522
+In our example, one map
+isn't producing game events.
+
+00:33:15.522 --> 00:33:18.011
+We check the host's game log settings,
+
+00:33:18.011 --> 00:33:20.724
+then send another test message on that map.
+
+00:33:21.313 --> 00:33:24.275
+After the next log read,
+press Re-run Check.
+
+00:33:24.275 --> 00:33:27.839
+If you need a new panel, open /setup again.
+
+00:33:27.839 --> 00:33:30.531
+Compare the same line before and after.
+
+00:33:31.113 --> 00:33:34.589
+Both maps now show readable
+logs in this example.
+
+00:33:34.589 --> 00:33:36.964
+The report checks configuration.
+
+00:33:36.964 --> 00:33:40.833
+A real user test tells you
+whether the experience works.
+
+00:33:41.413 --> 00:33:43.983
+With a regular member, verify welcome,
+
+00:33:43.983 --> 00:33:47.775
+the Survivor role, the Events
+toggle, and /pop view.
+
+00:33:47.775 --> 00:33:51.450
+Check they can't see staff logs
+or another person's ticket.
+
+00:33:52.047 --> 00:33:55.517
+With a helper, open
+and close a sample report.
+
+00:33:55.517 --> 00:33:58.400
+Confirm the transcript arrives privately
+
+00:33:58.400 --> 00:34:02.630
+and that the helper has no
+unnecessary administrative access.
+
+00:34:03.213 --> 00:34:05.559
+As the owner, check the linked map list,
+
+00:34:05.559 --> 00:34:09.703
+the status board after a refresh,
+and the trusted admin list.
+
+00:34:09.703 --> 00:34:13.076
+Leave destructive controls
+alone during testing.
+
+00:34:13.680 --> 00:34:17.890
+Keep a private note of your channel
+names, who manages each panel,
+
+00:34:17.890 --> 00:34:21.148
+and when you tested it.
+Leave out credentials.
+
+00:34:21.148 --> 00:34:24.472
+Repeat this check after
+staff or map changes.
+
+00:34:25.080 --> 00:34:28.910
+If you're stuck, visit Arkoris.net/support.
+
+00:34:28.910 --> 00:34:30.909
+Include the command, what you expected,
+
+00:34:30.909 --> 00:34:34.480
+what happened, and the time
+with your time zone.
+
+00:34:35.080 --> 00:34:39.400
+Crop out player details, private
+messages, and all credentials.
+
+00:34:39.400 --> 00:34:44.588
+Say whether the problem affects one map,
+one channel, or the whole server.
+
+00:34:45.180 --> 00:34:49.933
+That's the full setup. Invite your first
+players, keep the guide handy,
+
+00:34:49.933 --> 00:34:54.099
+and come back to Review Configuration
+whenever the cluster changes.
